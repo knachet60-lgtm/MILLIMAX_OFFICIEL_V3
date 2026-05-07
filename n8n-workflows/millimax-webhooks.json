@@ -1,0 +1,79 @@
+{
+  "name": "MILLIMAX AI - Webhooks",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "millimax-contact",
+        "responseMode": "responseNode"
+      },
+      "id": "contact-webhook",
+      "name": "Contact Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [240, 260]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "{\"ok\":true,\"type\":\"contact\"}"
+      },
+      "id": "contact-response",
+      "name": "Contact Response",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [520, 260]
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "millimax-analysis",
+        "responseMode": "responseNode"
+      },
+      "id": "analysis-webhook",
+      "name": "Analysis Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [240, 520]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "{\"ok\":true,\"type\":\"analysis\"}"
+      },
+      "id": "analysis-response",
+      "name": "Analysis Response",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [520, 520]
+    }
+  ],
+  "connections": {
+    "Contact Webhook": {
+      "main": [
+        [
+          {
+            "node": "Contact Response",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Analysis Webhook": {
+      "main": [
+        [
+          {
+            "node": "Analysis Response",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

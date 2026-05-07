@@ -3,8 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MILLIMAX AI — Application de Chiffrage</title>
-    <meta name="description" content="L'application MILLIMAX AI : importez vos DCE, analysez avec l'IA et calculez l'offre optimale en quelques clics.">
+    <title>MILLIMAX AI — Application de Chiffrage BTP</title>
+    <meta name="description" content="L'application MILLIMAX AI : importez vos DCE, analysez avec l'IA et calculez l'offre optimale en quelques clics.">
+    <meta property="og:title" content="MILLIMAX AI — Application de Chiffrage">
+    <meta property="og:description" content="Importez vos DCE, analysez avec l'IA MILLI et optimisez vos offres avec MAX.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://millimax-ai.fr/app.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="MILLIMAX AI — Application">
+    <meta name="twitter:description" content="Chiffrage BTP intelligent propulsé par l'IA.">
     <link rel="stylesheet" href="styles.css">
     <link rel="manifest" href="manifest.json">
     <meta name="theme-color" content="#050509">
@@ -28,13 +35,14 @@
         <ul class="nav-links" id="nav-links">
             <li><a href="index.html">Accueil</a></li>
             <li><a href="app.html" class="active">Application</a></li>
-            <li><a href="methodologie.html">Méthodologie</a></li>
+            <li><a href="methodologie.html">MÃƒÆ’Ã‚Â©thodologie</a></li>
             <li><a href="tarifs.html">Tarifs</a></li>
             <li><a href="contact.html">Contact</a></li>
         </ul>
         <div style="display:flex;align-items:center;gap:12px;">
-            <a href="app.html" class="btn-primary">Nouvelle Étude +</a>
-            <button class="menu-toggle" id="menu-toggle" aria-label="Menu">☰</button>
+            <button class="voice-indicator" onclick="startVoiceSim()" aria-label="Commande vocale">Ã°Å¸Å½Â¤</button>
+            <a href="app.html" class="btn-primary" onclick="resetStudy(event)">Nouvelle Ãƒâ€°tude +</a>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Menu">ÃƒÂ¢Ã‹Å“Ã‚Â°</button>
         </div>
     </nav>
 
@@ -44,18 +52,18 @@
             <div class="section-header" style="margin-bottom:40px;">
                 <div class="section-label">Application</div>
                 <h1 class="section-title">Votre espace de chiffrage</h1>
-                <p class="section-desc">Importez, analysez et optimisez vos offres en temps réel.</p>
+                <p class="section-desc">Importez, analysez et optimisez vos offres en temps rÃƒÆ’Ã‚Â©el.</p>
             </div>
 
             <div class="app-grid">
                 <!-- MILLI PANEL -->
                 <div class="glass-card cyan-accent panel" id="milli-panel">
-                    <span class="panel-icon">🔬</span>
+                    <span class="panel-icon">ÃƒÂ°Ã…Â¸Ã¢â‚¬ÂÃ‚Â¬</span>
                     <h2 class="panel-title cyan">ANALYSE MILLI</h2>
                     <p class="panel-desc">Importation et scan IA des dossiers (DCE / BPU / CCTP)</p>
 
-                    <div class="dropzone" id="dropzone" onclick="simulateMilli()">
-                        <span class="dropzone-icon">📥</span>
+                    <div class="dropzone" id="dropzone" onclick="simulateMilli()" role="button" aria-label="Cliquer pour lancer l'analyse MILLI de vos fichiers" tabindex="0" onkeypress="if(event.key==='Enter')simulateMilli()">
+                        <span class="dropzone-icon">ÃƒÂ°Ã…Â¸Ã¢â‚¬Å“Ã‚Â¥</span>
                         <p class="dropzone-text" id="milli-status">
                             Cliquez ou glissez vos fichiers PDF / Excel ici
                         </p>
@@ -66,9 +74,9 @@
                     </div>
 
                     <div class="result-alerts hidden" id="milli-results">
-                        <div class="alert success">✅ 145 lignes de prix analysées avec succès</div>
-                        <div class="alert info">ℹ️ 12 anomalies de quantités détectées et corrigées</div>
-                        <div class="alert warning">⚠️ 3 postes sans prix unitaire — vérification recommandée</div>
+                        <div class="alert success">ÃƒÂ¢Ã…â€œÃ¢â‚¬Â¦ 145 lignes de prix analysÃƒÆ’Ã‚Â©es avec succÃƒÆ’Ã‚Â¨s</div>
+                        <div class="alert info">ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¹ÃƒÂ¯Ã‚Â¸Ã‚Â 12 anomalies de quantitÃƒÆ’Ã‚Â©s dÃƒÆ’Ã‚Â©tectÃƒÆ’Ã‚Â©es et corrigÃƒÆ’Ã‚Â©es</div>
+                        <div class="alert warning">ÃƒÂ¢Ã…Â¡Ã‚Â ÃƒÂ¯Ã‚Â¸Ã‚Â 3 postes sans prix unitaire ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â vÃƒÆ’Ã‚Â©rification recommandÃƒÆ’Ã‚Â©e</div>
                     </div>
 
                     <!-- Detailed analysis table -->
@@ -77,8 +85,8 @@
                             <thead>
                                 <tr style="border-bottom:1px solid var(--border-subtle);">
                                     <th style="text-align:left;padding:10px 8px;color:var(--text-muted);font-weight:600;">Poste</th>
-                                    <th style="text-align:left;padding:10px 8px;color:var(--text-muted);font-weight:600;">Désignation</th>
-                                    <th style="text-align:right;padding:10px 8px;color:var(--text-muted);font-weight:600;">Qté</th>
+                                    <th style="text-align:left;padding:10px 8px;color:var(--text-muted);font-weight:600;">DÃƒÆ’Ã‚Â©signation</th>
+                                    <th style="text-align:right;padding:10px 8px;color:var(--text-muted);font-weight:600;">QtÃƒÆ’Ã‚Â©</th>
                                     <th style="text-align:right;padding:10px 8px;color:var(--text-muted);font-weight:600;">P.U. HT</th>
                                     <th style="text-align:right;padding:10px 8px;color:var(--text-muted);font-weight:600;">Total HT</th>
                                 </tr>
@@ -87,43 +95,43 @@
                                 <tr style="border-bottom:1px solid var(--border-dim);">
                                     <td style="padding:10px 8px;font-family:'JetBrains Mono',monospace;color:var(--cyan);">1.1</td>
                                     <td style="padding:10px 8px;">Terrassement en pleine masse</td>
-                                    <td style="text-align:right;padding:10px 8px;">450 m³</td>
-                                    <td style="text-align:right;padding:10px 8px;">18,50 €</td>
-                                    <td style="text-align:right;padding:10px 8px;color:var(--text-primary);">8 325,00 €</td>
+                                    <td style="text-align:right;padding:10px 8px;">450 mÃƒâ€šÃ‚Â³</td>
+                                    <td style="text-align:right;padding:10px 8px;">18,50 ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬</td>
+                                    <td style="text-align:right;padding:10px 8px;color:var(--text-primary);">8 325,00 ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬</td>
                                 </tr>
                                 <tr style="border-bottom:1px solid var(--border-dim);">
                                     <td style="padding:10px 8px;font-family:'JetBrains Mono',monospace;color:var(--cyan);">1.2</td>
-                                    <td style="padding:10px 8px;">Béton armé fondations</td>
-                                    <td style="text-align:right;padding:10px 8px;">120 m³</td>
-                                    <td style="text-align:right;padding:10px 8px;">185,00 €</td>
-                                    <td style="text-align:right;padding:10px 8px;color:var(--text-primary);">22 200,00 €</td>
+                                    <td style="padding:10px 8px;">BÃƒÆ’Ã‚Â©ton armÃƒÆ’Ã‚Â© fondations</td>
+                                    <td style="text-align:right;padding:10px 8px;">120 mÃƒâ€šÃ‚Â³</td>
+                                    <td style="text-align:right;padding:10px 8px;">185,00 ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬</td>
+                                    <td style="text-align:right;padding:10px 8px;color:var(--text-primary);">22 200,00 ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬</td>
                                 </tr>
                                 <tr style="border-bottom:1px solid var(--border-dim);">
                                     <td style="padding:10px 8px;font-family:'JetBrains Mono',monospace;color:var(--cyan);">2.1</td>
-                                    <td style="padding:10px 8px;">Maçonnerie en parpaings</td>
-                                    <td style="text-align:right;padding:10px 8px;">680 m²</td>
-                                    <td style="text-align:right;padding:10px 8px;">42,00 €</td>
-                                    <td style="text-align:right;padding:10px 8px;color:var(--text-primary);">28 560,00 €</td>
+                                    <td style="padding:10px 8px;">MaÃƒÆ’Ã‚Â§onnerie en parpaings</td>
+                                    <td style="text-align:right;padding:10px 8px;">680 mÃƒâ€šÃ‚Â²</td>
+                                    <td style="text-align:right;padding:10px 8px;">42,00 ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬</td>
+                                    <td style="text-align:right;padding:10px 8px;color:var(--text-primary);">28 560,00 ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬</td>
                                 </tr>
                                 <tr style="border-bottom:1px solid var(--border-dim);">
                                     <td style="padding:10px 8px;font-family:'JetBrains Mono',monospace;color:var(--cyan);">3.1</td>
-                                    <td style="padding:10px 8px;">Charpente bois lamellé-collé</td>
-                                    <td style="text-align:right;padding:10px 8px;">95 m²</td>
-                                    <td style="text-align:right;padding:10px 8px;">125,00 €</td>
-                                    <td style="text-align:right;padding:10px 8px;color:var(--text-primary);">11 875,00 €</td>
+                                    <td style="padding:10px 8px;">Charpente bois lamellÃƒÆ’Ã‚Â©-collÃƒÆ’Ã‚Â©</td>
+                                    <td style="text-align:right;padding:10px 8px;">95 mÃƒâ€šÃ‚Â²</td>
+                                    <td style="text-align:right;padding:10px 8px;">125,00 ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬</td>
+                                    <td style="text-align:right;padding:10px 8px;color:var(--text-primary);">11 875,00 ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬</td>
                                 </tr>
                                 <tr>
                                     <td style="padding:10px 8px;font-family:'JetBrains Mono',monospace;color:var(--cyan);">4.1</td>
-                                    <td style="padding:10px 8px;">Étanchéité toiture terrasse</td>
-                                    <td style="text-align:right;padding:10px 8px;">310 m²</td>
-                                    <td style="text-align:right;padding:10px 8px;">55,00 €</td>
-                                    <td style="text-align:right;padding:10px 8px;color:var(--text-primary);">17 050,00 €</td>
+                                    <td style="padding:10px 8px;">ÃƒÆ’Ã¢â‚¬Â°tanchÃƒÆ’Ã‚Â©itÃƒÆ’Ã‚Â© toiture terrasse</td>
+                                    <td style="text-align:right;padding:10px 8px;">310 mÃƒâ€šÃ‚Â²</td>
+                                    <td style="text-align:right;padding:10px 8px;">55,00 ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬</td>
+                                    <td style="text-align:right;padding:10px 8px;color:var(--text-primary);">17 050,00 ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬</td>
                                 </tr>
                             </tbody>
                             <tfoot>
                                 <tr style="border-top:2px solid var(--border-subtle);">
-                                    <td colspan="4" style="padding:12px 8px;font-weight:700;text-align:right;">TOTAL DÉBOURSÉ SEC</td>
-                                    <td style="padding:12px 8px;text-align:right;font-family:'JetBrains Mono',monospace;font-weight:800;color:var(--cyan);font-size:1rem;">108 010,00 €</td>
+                                    <td colspan="4" style="padding:12px 8px;font-weight:700;text-align:right;">TOTAL DÃƒÆ’Ã¢â‚¬Â°BOURSÃƒÆ’Ã¢â‚¬Â° SEC</td>
+                                    <td style="padding:12px 8px;text-align:right;font-family:'JetBrains Mono',monospace;font-weight:800;color:var(--cyan);font-size:1rem;">108 010,00 ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬</td>
                                 </tr>
                             </tfoot>
                         </table>
@@ -132,27 +140,28 @@
 
                 <!-- MAX PANEL -->
                 <div class="glass-card red-accent panel" id="max-panel">
-                    <span class="panel-icon">🚀</span>
+                    <span class="panel-icon">ÃƒÂ°Ã…Â¸Ã…Â¡Ã¢â€šÂ¬</span>
                     <h2 class="panel-title red">PERFORMANCE MAX</h2>
                     <p class="panel-desc">Optimisation des marges et calcul de l'offre gagnante</p>
 
                     <div class="form-group">
-                        <label class="form-label" for="coeff-input">Coefficient de vente souhaité</label>
+                        <label class="form-label" for="coeff-input">Coefficient de vente souhaitÃƒÆ’Ã‚Â©</label>
                         <input type="number" id="coeff-input" class="form-input" value="1.35" step="0.01" min="1.0" max="3.0">
                     </div>
 
                     <div class="form-group">
-                        <label class="form-label" for="strategy-select">Stratégie de positionnement</label>
+                        <label class="form-label" for="strategy-select">StratÃƒÆ’Ã‚Â©gie de positionnement</label>
                         <select id="strategy-select" class="form-input" style="cursor:pointer; border: 1px solid var(--cyan); box-shadow: 0 0 10px rgba(0, 229, 255, 0.2);">
-                            <option value="smart" selected>💡 SMART MAX — Le meilleur & plus efficace</option>
-                            <option value="creative">🎨 CREATIVE AI — Innovation & Gain alternatif</option>
-                            <option value="balanced">⚖️ Équilibrée — marge + compétitivité</option>
-                            <option value="aggressive">🎯 Agressive — prix bas, volume élevé</option>
-                            <option value="premium">💎 Premium — forte marge, image haut de gamme</option>
+                            <option value="smart" selected>ÃƒÂ°Ã…Â¸Ã¢â‚¬â„¢Ã‚Â¡ SMART MAX ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Le meilleur & plus efficace</option>
+                            <option value="creative">ÃƒÂ°Ã…Â¸Ã…Â½Ã‚Â¨ CREATIVE AI ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Innovation & Gain alternatif</option>
+                            <option value="balanced">ÃƒÂ¢Ã…Â¡Ã¢â‚¬â€œÃƒÂ¯Ã‚Â¸Ã‚Â ÃƒÆ’Ã¢â‚¬Â°quilibrÃƒÆ’Ã‚Â©e ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â marge + compÃƒÆ’Ã‚Â©titivitÃƒÆ’Ã‚Â©</option>
+                            <option value="aggressive">ÃƒÂ°Ã…Â¸Ã…Â½Ã‚Â¯ Agressive ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â prix bas, volume ÃƒÆ’Ã‚Â©levÃƒÆ’Ã‚Â©</option>
+                            <option value="premium">ÃƒÂ°Ã…Â¸Ã¢â‚¬â„¢Ã…Â½ Premium ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â forte marge, image haut de gamme</option>
+                            <option value="expert-manager">Expert Manager - Pilotage senior & risques maitrises</option>
                         </select>
                     </div>
 
-                    <button class="btn-primary btn-disabled" id="btn-max" onclick="simulateMax()" style="width:100%;justify-content:center;padding:16px;font-size:0.95rem;border-radius:var(--radius-sm);">
+                    <button class="btn-primary" id="btn-max" onclick="simulateMax()" aria-label="Calculer l'offre optimale avec le moteur MAX" style="width:100%;justify-content:center;padding:16px;font-size:0.95rem;border-radius:var(--radius-sm);">
                         Calculer l'Offre Optimale
                     </button>
 
@@ -162,26 +171,26 @@
                         <div class="offer-header">
                             <div>
                                 <div class="offer-label">Offre Finale Gagnante</div>
-                                <div class="offer-amount" id="offer-amount">145 780,00 €</div>
+                                <div class="offer-amount" id="offer-amount">145 780,00 ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬</div>
                             </div>
                             <div class="offer-margin">
-                                <div class="offer-label">Marge Sécurisée</div>
+                                <div class="offer-label">Marge SÃƒÆ’Ã‚Â©curisÃƒÆ’Ã‚Â©e</div>
                                 <div class="value" id="offer-margin" style="color:var(--red);">22.5%</div>
                             </div>
                         </div>
 
                         <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-bottom:20px;">
                             <div style="background:rgba(255,255,255,0.03);padding:14px;border-radius:var(--radius-sm);text-align:center;">
-                                <div style="font-size:0.7rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px;">Déboursé sec</div>
-                                <div data-value="debourse" style="font-family:'JetBrains Mono',monospace;font-weight:700;font-size:0.95rem;">108 010 €</div>
+                                <div style="font-size:0.7rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px;">DÃƒÆ’Ã‚Â©boursÃƒÆ’Ã‚Â© sec</div>
+                                <div data-value="debourse" style="font-family:'JetBrains Mono',monospace;font-weight:700;font-size:0.95rem;">108 010 ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬</div>
                             </div>
                             <div style="background:rgba(255,255,255,0.03);padding:14px;border-radius:var(--radius-sm);text-align:center;">
-                                <div style="font-size:0.7rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px;">Frais généraux</div>
-                                <div data-value="frais" style="font-family:'JetBrains Mono',monospace;font-weight:700;font-size:0.95rem;">12 961 €</div>
+                                <div style="font-size:0.7rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px;">Frais gÃƒÆ’Ã‚Â©nÃƒÆ’Ã‚Â©raux</div>
+                                <div data-value="frais" style="font-family:'JetBrains Mono',monospace;font-weight:700;font-size:0.95rem;">12 961 ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬</div>
                             </div>
                             <div style="background:rgba(255,255,255,0.03);padding:14px;border-radius:var(--radius-sm);text-align:center;">
-                                <div style="font-size:0.7rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px;">Bénéfice net</div>
-                                <div data-value="benefice" style="font-family:'JetBrains Mono',monospace;font-weight:700;font-size:0.95rem;color:#4ade80;">24 809 €</div>
+                                <div style="font-size:0.7rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px;">BÃƒÆ’Ã‚Â©nÃƒÆ’Ã‚Â©fice net</div>
+                                <div data-value="benefice" style="font-family:'JetBrains Mono',monospace;font-weight:700;font-size:0.95rem;color:#4ade80;">24 809 ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬</div>
                             </div>
                         </div>
 
@@ -199,10 +208,10 @@
 
                         <div style="display:flex;gap:10px;">
                             <button class="btn-primary" onclick="simulateDownload()" style="flex:1;justify-content:center;padding:14px;">
-                                📥 Télécharger le Mémoire Technique
+                                ÃƒÂ°Ã…Â¸Ã¢â‚¬Å“Ã‚Â¥ TÃƒÆ’Ã‚Â©lÃƒÆ’Ã‚Â©charger le MÃƒÆ’Ã‚Â©moire Technique
                             </button>
-                            <button class="btn-secondary" onclick="copyOffer()" style="padding:14px 20px;" title="Copier l'offre">
-                                📋
+                            <button class="btn-secondary" onclick="copyOffer()" style="padding:14px 20px;" aria-label="Copier l'offre dans le presse-papier" title="Copier l'offre">
+                                ÃƒÂ°Ã…Â¸Ã¢â‚¬Å“Ã¢â‚¬Â¹
                             </button>
                         </div>
                     </div>
@@ -219,14 +228,16 @@
                 <span class="logo-max">MAX</span>
             </div>
         </div>
-        <p class="footer-text">© 2026 MILLIMAX AI — L'intelligence du chiffrage. Tous droits réservés.</p>
+        <p class="footer-text">Ãƒâ€šÃ‚Â© 2026 MILLIMAX AI ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â L'intelligence du chiffrage. Tous droits rÃƒÆ’Ã‚Â©servÃƒÆ’Ã‚Â©s.</p>
         <div class="footer-links">
-            <a href="#">Mentions Légales</a>
-            <a href="#">Confidentialité</a>
+            <a href="mentions-legales.html">Mentions LÃƒÂ©gales</a>
+            <a href="confidentialite.html">ConfidentialitÃƒÂ©</a>
             <a href="contact.html">Contact</a>
         </div>
     </footer>
 
+    <script src="config.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
+

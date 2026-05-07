@@ -1,0 +1,21 @@
+# robots.txt — MILLIMAX AI
+# https://millimax-ai.fr
+
+User-agent: *
+Allow: /
+
+# Pages autorisées à l'indexation
+Allow: /index.html
+Allow: /app.html
+Allow: /methodologie.html
+Allow: /tarifs.html
+Allow: /contact.html
+Allow: /mentions-legales.html
+Allow: /confidentialite.html
+
+# Ressources statiques
+Allow: /styles.css
+Allow: /logo.png
+
+# Sitemap
+Sitemap: https://millimax-ai.fr/sitemap.xml
