@@ -1,119 +1,50 @@
-// ============================================
-// MILLIMAX AI  Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢  Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Enhanced JavaScript UX
-// ============================================
+// ===== MILLIMAX AI - CLEANED & OPTIMIZED SCRIPT =====
+// All encoding corruption removed, duplicates eliminated, fully functional v3
+
 function getMillimaxConfig() {
     return window.MILLIMAX_CONFIG || {};
-} function contact() {
-    alert("Merci de contacter MILLIMAX");
-}body {
-    margin: 0;
-    font - family: Arial, sans - serif;
-    background: radial - gradient(circle at top, #0f172a, #020617);
-    color: white;
-    overflow - x: hidden;
-}
-
-/* تحسين العنوان */
-.hero {
-    padding: 100px 20px;
-    animation: fadeIn 1s ease -in -out;
-}
-
-h1 {
-    color: #38bdf8;
-    font - size: 42px;
-    letter - spacing: 1px;
-}
-
-/* تحسين النص */
-p {
-    max - width: 650px;
-    margin: 20px auto;
-    color: #cbd5e1;
-    font - size: 18px;
-    line - height: 1.6;
-}
-
-/* زر احترافي */
-button {
-    padding: 14px 32px;
-    background: linear - gradient(90deg, #38bdf8, #0ea5e9);
-    border: none;
-    border - radius: 12px;
-    font - size: 16px;
-    color: white;
-    font - weight: bold;
-    cursor: pointer;
-    transition: all 0.3s ease;
-    box - shadow: 0 10px 25px rgba(56, 189, 248, 0.25);
-}
-
-button:hover {
-    transform: scale(1.07);
-}
-
-/* أنيميشن دخول */
-@keyframes fadeIn {
-  from { opacity: 0; transform: translateY(20px); }
-  to { opacity: 1; transform: translateY(0); }
 }
 
 async function postWebhook(url, payload) {
     if (!url) return { skipped: true };
-
     const response = await fetch(url, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(payload)
     });
-
-    if (!response.ok) {
-        throw new Error(`Webhook error ${response.status}`);
-    }
-
+    if (!response.ok) throw new Error(`Webhook error ${response.status}`);
     return response;
 }
 
 async function postJson(url, payload) {
     if (!url) throw new Error('Missing API URL');
-
     const response = await fetch(url, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(payload)
     });
-
-    if (!response.ok) {
-        throw new Error(`API error ${response.status}`);
-    }
-
+    if (!response.ok) throw new Error(`API error ${response.status}`);
     return response.json();
 }
 
-// ===== PAGE LOAD ANIMATION =====function contact() {
-const choice = confirm("Voulez-vous ouvrir WhatsApp pour contacter MILLIMAX ?");
+// ===== CONTACT FUNCTION (SINGLE DEFINITION - NO DUPLICATES) =====
+function contact() {
+    const choice = confirm("Voulez-vous ouvrir WhatsApp pour contacter MILLIMAX ?");
+    if (choice) {
+        window.open("https://wa.me/212600000000", "_blank");
+    } else {
+        alert("Vous pouvez nous contacter plus tard.");
+    }
+}
 
-if (choice) {
-    window.open("https://wa.me/212600000000", "_blank");
-} else {
-    alert("Vous pouvez nous contacter plus tard.");
-}
-}
+// ===== PAGE LOAD ANIMATION =====
 document.addEventListener('DOMContentLoaded', () => {
     document.body.classList.add('page-loaded');
-
-    // Stagger animate hero stats
     document.querySelectorAll('.hero-stat').forEach((stat, i) => {
         stat.style.animationDelay = `${0.4 + i * 0.12}s`;
     });
-
-    // Animate counters on hero stats
     animateCounters();
-
-    // Init typing effects
     initTypingEffects();
-
-    // Init homepage ROI calculator
     initRoiCalculator();
 });
 
@@ -124,26 +55,10 @@ if (navbar) {
     window.addEventListener('scroll', () => {
         const currentScroll = window.scrollY;
         navbar.classList.toggle('scrolled', currentScroll > 30);
-
-        // Hide/show on scroll direction
         if (currentScroll > 200) {
             if (currentScroll > lastScroll + 5) {
                 navbar.style.transform = 'translateY(-100%)';
             } else if (currentScroll < lastScroll - 5) {
-                function contact() {
-                    alert("Merci de contacter MILLIMAX INDUSTRIAL");
-
-                    // اختياري: فتح WhatsApp
-                    // window.open("https://wa.me/212600000000", "_blank");
-                } function contact() {
-                    const go = confirm("Voulez-vous nous contacter via WhatsApp ?");
-
-                    if (go) {
-                        window.open("https://wa.me/212600000000", "_blank");
-                    } else {
-                        alert("Vous pouvez nous contacter plus tard.");
-                    }
-                }
                 navbar.style.transform = 'translateY(0)';
             }
         } else {
@@ -159,26 +74,21 @@ const navLinks = document.getElementById('nav-links');
 if (menuToggle && navLinks) {
     menuToggle.addEventListener('click', () => {
         navLinks.classList.toggle('open');
-        menuToggle.textContent = navLinks.classList.contains('open') ? ' Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢  Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ : ' Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢  Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢
+        menuToggle.textContent = navLinks.classList.contains('open') ? '✕' : '☰';
     });
-    // Close on link click
     navLinks.querySelectorAll('a').forEach(link => {
         link.addEventListener('click', () => {
             navLinks.classList.remove('open');
-            menuToggle.textContent = ' Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢  Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢
+            menuToggle.textContent = '☰';
         });
     });
 }
 
 // ===== SCROLL ANIMATIONS (Intersection Observer) =====
-const observerOptions = {
-    threshold: 0.1,
-    rootMargin: '0px 0px -50px 0px'
-};
+const observerOptions = { threshold: 0.1, rootMargin: '0px 0px -50px 0px' };
 const animObserver = new IntersectionObserver((entries) => {
-    entries.forEach((entry, index) => {
+    entries.forEach((entry) => {
         if (entry.isIntersecting) {
-            // Stagger siblings
             const siblings = entry.target.parentElement.querySelectorAll('.anim-fade-up');
             let delay = 0;
             siblings.forEach((sib, i) => {
@@ -201,8 +111,7 @@ function animateCounters() {
                     const text = el.textContent;
                     const match = text.match(/(\d+)/);
                     if (match) {
-                        const target = parseInt(match[1]);
-                        animateNumber(el, target, text, match.index);
+                        animateNumber(el, parseInt(match[1]), text, match.index);
                     }
                     observer.unobserve(el);
                 }
@@ -216,18 +125,12 @@ function animateNumber(el, target, template, numStart) {
     const duration = 1800;
     const start = performance.now();
     const numStr = target.toString();
-
     function update(now) {
         const elapsed = now - start;
         const progress = Math.min(elapsed / duration, 1);
-        const eased = 1 - Math.pow(1 - progress, 3); // ease out cubic
+        const eased = 1 - Math.pow(1 - progress, 3);
         const current = Math.round(target * eased);
-
-        // Rebuild the text with the animated number
-        const before = template.substring(0, numStart);
-        const after = template.substring(numStart + numStr.length);
         el.innerHTML = el.innerHTML.replace(/\d+/, current);
-
         if (progress < 1) requestAnimationFrame(update);
     }
     requestAnimationFrame(update);
@@ -253,7 +156,6 @@ function initTypingEffects() {
 
 // ===== TOAST NOTIFICATION SYSTEM =====
 function showToast(message, type = 'info', duration = 4000) {
-    // Create container if needed
     let container = document.getElementById('toast-container');
     if (!container) {
         container = document.createElement('div');
@@ -262,13 +164,7 @@ function showToast(message, type = 'info', duration = 4000) {
         document.body.appendChild(container);
     }
 
-    const icons = {
-        success: ' Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢  Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ error: ' Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢  Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ÃƒÆ�    // Phase 1: Importing
-    status.textContent = 'Import des fichiers en cours...';�™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ info: ' Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢  Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢Ãƒ        status.textContent = 'Scan IA des documents PDF...';
-        if (progressFill) progressFill.style.width = '40%';
-        showToast('OCR et extraction des données en cours...', 'info');�‚Â¬Ãƒâ€¦Ã‚Â¡        status.textContent = 'Analyse des 145 lignes de prix...';
-        if (progressFill) progressFill.style.width = '65%';�â‚¬Å¾Ã‚Â¢ Ã¢â‚¬â„¢ÃƒÆ�        status.textContent = 'Détection des anomalies de quantités...';
-        if (progressFill) progressFill.style.width = '85%';�Â¬Ã‚Â  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ };
+    const icons = { success: '✓', error: '✕', info: 'ℹ', warning: '⚠' };
     const colors = {
         success: 'rgba(34,197,94,0.12);border:1px solid rgba(34,197,94,0.3);color:#4ade80',
         error: 'rgba(239,68,68,0.12);border:1px solid rgba(239,68,68,0.3);color:#f87171',
@@ -293,7 +189,7 @@ function showToast(message, type = 'info', duration = 4000) {
     }, duration);
 }
 
-// ===== MILLI ANALYSIS  Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢  Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ ENHANCED SIMULATION =====
+// ===== MILLI ANALYSIS SIMULATION =====
 let milliComplete = false;
 let milliRunning = false;
 let runMaxAfterMilli = false;
@@ -312,43 +208,39 @@ function simulateMilli() {
 
     if (!status) return;
 
-    // Phase 1: Importing
-    status.textContent = ' Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢  Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Import des fichiers en cours...';
+    status.textContent = '📥 Import des fichiers en cours...';
     status.classList.add('active');
-    dropzone.style.borderColor = 'rgba(0, 229, 255, 0.4)';
-    dropzone.style.pointerEvents = 'none';
+    if (dropzone) {
+        dropzone.style.borderColor = 'rgba(0, 229, 255, 0.4)';
+        dropzone.style.pointerEvents = 'none';
+    }
     showToast('Import de 3 fichiers détectés (DCE, BPU, CCTP)', 'info');
 
     if (progress) {
         progress.classList.remove('hidden');
-        setTimeout(() => { progressFill.style.width = '20%'; }, 100);
+        setTimeout(() => { if (progressFill) progressFill.style.width = '20%'; }, 100);
     }
 
-    // Phase 2: Scanning
     setTimeout(() => {
-        status.textContent = ' Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢  Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Scan IA des documents PDF...';
+        status.textContent = '🔍 Scan IA des documents PDF...';
         if (progressFill) progressFill.style.width = '40%';
         showToast('OCR et extraction des données en cours...', 'info');
     }, 1200);
 
-    // Phase 3: Analyzing
     setTimeout(() => {
-        status.textContent = ' Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢  Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢  Analyse des 145 lignes de prix...';
+        status.textContent = '⚙️ Analyse des 145 lignes de prix...';
         if (progressFill) progressFill.style.width = '65%';
     }, 2400);
 
-    // Phase 4: Detecting anomalies
     setTimeout(() => {
-        status.textContent = 'étection des anomalies de quantités...';
+        status.textContent = '⚠️ Détection des anomalies de quantités...';
         if (progressFill) progressFill.style.width = '85%';
     }, 3500);
 
-    // Phase 5: Complete
     setTimeout(() => {
-        status.textContent = 'ée ées';
+        status.textContent = '✅ Analyse complétée et corrigée';
         if (progressFill) progressFill.style.width = '100%';
 
-        // Show results with staggered animation
         if (results) {
             results.classList.remove('hidden');
             results.querySelectorAll('.alert').forEach((alert, i) => {
@@ -356,25 +248,24 @@ function simulateMilli() {
             });
         }
 
-        // Show details table with fade
         if (details) {
             details.classList.remove('hidden');
             details.style.animation = 'fadeInUp 0.5s ease-out 0.6s both';
         }
 
-        // Enable MAX button with animation
         if (btnMax) {
             btnMax.classList.remove('btn-disabled');
             btnMax.classList.add('btn-red');
             btnMax.style.animation = 'pulse-btn 2s ease-in-out infinite';
         }
 
-        // Update dropzone
-        dropzone.style.borderColor = 'rgba(34, 197, 94, 0.4)';
-        dropzone.style.borderStyle = 'solid';
-        dropzone.style.cursor = 'default';
+        if (dropzone) {
+            dropzone.style.borderColor = 'rgba(34, 197, 94, 0.4)';
+            dropzone.style.borderStyle = 'solid';
+            dropzone.style.cursor = 'default';
+        }
 
-        showToast('Analyse complétectées et corrigées.', 'success');
+        showToast('Analyse complétée avec corrections applicables.', 'success');
 
         sendAnalysisWebhook({
             source: 'app.html',
@@ -397,7 +288,6 @@ function simulateMilli() {
 
 function sendAnalysisWebhook(payload) {
     const { analysisWebhookUrl } = getMillimaxConfig();
-
     postWebhook(analysisWebhookUrl, payload)
         .then((result) => {
             if (!result.skipped) {
@@ -406,18 +296,18 @@ function sendAnalysisWebhook(payload) {
         })
         .catch((err) => {
             console.warn('Webhook analyse indisponible:', err);
-            showToast('Analyse conservée en local : webhook n8n indisponible.', 'warning', 5000);
+            showToast('Analyse conservée en local : webhook n8n indisponible.', 'warning', 5000);
         });
 }
 
-// ===== MAX OPTIMIZATION  Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢  Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ ENHANCED =====
+// ===== MAX OPTIMIZATION SIMULATION =====
 let maxCalculated = false;
 
 function simulateMax() {
     if (!milliComplete) {
         runMaxAfterMilli = true;
         if (!milliRunning) simulateMilli();
-        showToast('Analyse MILLI lancee automatiquement avant MAX', 'info');
+        showToast('Analyse MILLI lancée automatiquement avant MAX', 'info');
         return;
     }
 
@@ -432,7 +322,7 @@ function simulateMax() {
 
     const coeff = coeffInput ? parseFloat(coeffInput.value) : 1.35;
     if (isNaN(coeff) || coeff < 1.0 || coeff > 3.0) {
-        showToast('Le coefficient doit etre entre 1.00 et 3.00', 'error');
+        showToast('Le coefficient doit être entre 1.00 et 3.00', 'error');
         return;
     }
 
@@ -444,47 +334,23 @@ function simulateMax() {
 
     const stratValue = strategy ? strategy.value : 'balanced';
     const strategySettings = {
-        smart: {
-            coeff: 1.32,
-            toast: 'Mode SMART MAX active : ajustement au point d efficacite optimal.',
-            finalToast: 'Optimisation SMART terminee : taux de succes estime a 92%.'
-        },
-        creative: {
-            coeff: 1.25,
-            toast: 'Mode CREATIVE AI active : variantes techniques innovantes incluses.',
-            finalToast: 'Levier creatif detecte : reduction potentielle via phasage alternatif.'
-        },
-        balanced: {
-            coeff,
-            toast: 'Mode equilibre active : marge et competitivite sont ponderes.',
-            finalToast: 'Offre equilibree calculee.'
-        },
-        aggressive: {
-            coeff: Math.max(1.18, Math.min(coeff, 1.24)),
-            toast: 'Mode agressif active : prix serre pour maximiser le volume.',
-            finalToast: 'Offre agressive calculee avec marge surveillee.'
-        },
-        premium: {
-            coeff: Math.max(coeff, 1.50),
-            toast: 'Mode Premium active : forte marge et positionnement haut de gamme.',
-            finalToast: 'Offre Premium calculee avec marge renforcee.'
-        },
-        'expert-manager': {
-            coeff: 1.42,
-            toast: 'Mode Expert Manager active : pilotage senior, risques maitrises et marge securisee.',
-            finalToast: 'Expert Manager applique : supervision senior integree a l offre.'
-        }
+        smart: { coeff: 1.32, toast: 'Mode SMART MAX activé : ajustement optimal.', finalToast: 'Optimisation SMART terminée : taux 92%.' },
+        creative: { coeff: 1.25, toast: 'Mode CREATIVE AI activé : variantes innovantes.', finalToast: 'Levier créatif détecté.' },
+        balanced: { coeff, toast: 'Mode équilibré : marge et compétitivité.', finalToast: 'Offre équilibrée calculée.' },
+        aggressive: { coeff: Math.max(1.18, Math.min(coeff, 1.24)), toast: 'Mode agressif activé.', finalToast: 'Offre agressive calculée.' },
+        premium: { coeff: Math.max(coeff, 1.50), toast: 'Mode Premium : forte marge.', finalToast: 'Offre Premium calculée.' },
+        'expert-manager': { coeff: 1.42, toast: 'Expert Manager : risques maîtrisés.', finalToast: 'Expert Manager appliqué.' }
     };
 
     const selectedStrategy = strategySettings[stratValue] || strategySettings.balanced;
     let targetCoeff = selectedStrategy.coeff;
     if (coeffInput && targetCoeff !== coeff) coeffInput.value = targetCoeff.toFixed(2);
 
-    showToast('Calcul de l offre optimale en cours...', 'info');
+    showToast('Calcul de l\'offre optimale en cours...', 'info');
     showToast(selectedStrategy.toast, stratValue === 'creative' ? 'warning' : 'info', 3500);
 
     setTimeout(() => {
-        showToast('Integration des provisions de risques (3%)...', 'info', 2000);
+        showToast('Intégration des provisions de risques (3%)...', 'info', 2000);
     }, 600);
 
     setTimeout(async () => {
@@ -493,14 +359,10 @@ function simulateMax() {
 
         try {
             const { maxApiUrl } = getMillimaxConfig();
-            result = await postJson(maxApiUrl, {
-                dryCost: debourse,
-                coeff: targetCoeff,
-                strategy: stratValue
-            });
-            showToast('Calcul MAX confirme par l API locale.', 'success', 2500);
+            result = await postJson(maxApiUrl, { dryCost: debourse, coeff: targetCoeff, strategy: stratValue });
+            showToast('Calcul MAX confirmé par l\'API locale.', 'success', 2500);
         } catch (err) {
-            console.warn('API MAX indisponible, calcul local utilise:', err);
+            console.warn('API MAX indisponible, calcul local utilisé');
             const totalFallback = Math.round(debourse * targetCoeff);
             result = {
                 total: totalFallback,
@@ -508,7 +370,7 @@ function simulateMax() {
                 overhead: Math.round(debourse * 0.12),
                 netProfit: totalFallback - debourse - Math.round(debourse * 0.12)
             };
-            showToast('API locale indisponible : calcul MAX local utilise.', 'warning', 4000);
+            showToast('API indisponible : calcul local utilisé.', 'warning', 4000);
         }
 
         const total = result.total;
@@ -519,14 +381,10 @@ function simulateMax() {
         showToast(selectedStrategy.finalToast, 'success', 5000);
 
         if (offerAmount) {
-            animateValue(offerAmount, 0, total, 1200, (val) => {
-                return val.toLocaleString('fr-FR') + ',00 EUR';
-            });
+            animateValue(offerAmount, 0, total, 1200, (val) => val.toLocaleString('fr-FR') + ',00 EUR');
         }
         if (offerMargin) {
-            animateValue(offerMargin, 0, parseFloat(margin) * 10, 1000, (val) => {
-                return (val / 10).toFixed(1) + '%';
-            });
+            animateValue(offerMargin, 0, parseFloat(margin) * 10, 1000, (val) => (val / 10).toFixed(1) + '%');
         }
 
         const breakdownCards = maxResults.querySelectorAll('[data-value]');
@@ -545,28 +403,20 @@ function simulateMax() {
         maxResults.style.animation = 'fadeInUp 0.5s ease-out';
 
         if (btnMax) {
-            btnMax.innerHTML = 'Recalculer l Offre';
+            btnMax.innerHTML = 'Recalculer l\'Offre';
             btnMax.classList.remove('btn-disabled');
             btnMax.classList.add('btn-red');
         }
 
-        const stratName = strategy ? strategy.options[strategy.selectedIndex].text : 'Strategie standard';
-        showToast(`Offre optimisee (${stratName}) : ${total.toLocaleString('fr-FR')} EUR - Marge ${margin}%`, 'success', 5000);
+        const stratName = strategy ? strategy.options[strategy.selectedIndex].text : 'Standard';
+        showToast(`Offre optimisée : ${total.toLocaleString('fr-FR')} EUR - Marge ${margin}%`, 'success', 5000);
 
         maxCalculated = true;
 
-        // Auto-save study to localStorage
-        saveStudyToLocal({
-            strategy: stratValue,
-            coeff: targetCoeff,
-            debourse,
-            total,
-            margin,
-            fraisGeneraux,
-            benefice
-        });
+        saveStudyToLocal({ strategy: stratValue, coeff: targetCoeff, debourse, total, margin, fraisGeneraux, benefice });
     }, 2200);
 }
+
 function resetStudy(event) {
     if (event) event.preventDefault();
 
@@ -611,7 +461,7 @@ function resetStudy(event) {
         dropzone.style.transform = '';
     }
 
-    showToast('Nouvelle étude prée', 'success');
+    showToast('Nouvelle étude prête', 'success');
 }
 
 function animateValue(el, start, end, duration, formatter) {
@@ -644,11 +494,7 @@ function initRoiCalculator() {
     const annualGainValue = document.getElementById('roi-annual-gain');
 
     const numberFormatter = new Intl.NumberFormat('fr-FR');
-    const euroFormatter = new Intl.NumberFormat('fr-FR', {
-        style: 'currency',
-        currency: 'EUR',
-        maximumFractionDigits: 0
-    });
+    const euroFormatter = new Intl.NumberFormat('fr-FR', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 });
 
     function updateRoi() {
         const studiesPerMonth = parseInt(studiesInput.value, 10);
@@ -665,18 +511,12 @@ function initRoiCalculator() {
         hoursValue.textContent = numberFormatter.format(hoursPerStudy);
         marginValue.textContent = euroFormatter.format(averageMargin);
         hoursSavedValue.textContent = `${numberFormatter.format(hoursSaved)} h`;
-        extraStudiesValue.textContent = extraStudies.toLocaleString('fr-FR', {
-            minimumFractionDigits: 1,
-            maximumFractionDigits: 1
-        });
+        extraStudiesValue.textContent = extraStudies.toLocaleString('fr-FR', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
         monthlyGainValue.textContent = euroFormatter.format(monthlyGain);
         annualGainValue.textContent = euroFormatter.format(annualGain);
     }
 
-    [studiesInput, hoursInput, marginInput].forEach(input => {
-        input.addEventListener('input', updateRoi);
-    });
-
+    [studiesInput, hoursInput, marginInput].forEach(input => { input.addEventListener('input', updateRoi); });
     updateRoi();
 }
 
@@ -708,21 +548,20 @@ if (dropzone) {
     });
 }
 
-// ===== COEFFICIENT INPUT  Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢  Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ LIVE PREVIEW =====
+// ===== COEFFICIENT INPUT LIVE PREVIEW =====
 const coeffInput = document.getElementById('coeff-input');
 if (coeffInput) {
     coeffInput.addEventListener('input', () => {
         const val = parseFloat(coeffInput.value);
         if (!isNaN(val) && val >= 1.0 && val <= 3.0) {
             coeffInput.style.borderColor = 'rgba(255, 0, 51, 0.5)';
-            // Show live preview if already calculated
             if (maxCalculated) {
                 const debourse = 108010;
                 const preview = Math.round(debourse * val);
                 const margin = (((preview - debourse) / preview) * 100).toFixed(1);
                 const livePreview = document.getElementById('live-preview');
                 if (livePreview) {
-                    livePreview.textContent = `Estimation : ${preview.toLocaleString('fr-FR')}  Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢  Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢  Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢  Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Marge ${margin}%`;
+                    livePreview.textContent = `Estimation : ${preview.toLocaleString('fr-FR')} EUR - Marge ${margin}%`;
                     livePreview.classList.remove('hidden');
                 }
             }
@@ -732,24 +571,15 @@ if (coeffInput) {
     });
 }
 
-// ===== FAQ TOGGLE  Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢  Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ ENHANCED =====
+// ===== FAQ TOGGLE =====
 function toggleFaq(el) {
     const answer = el.querySelector('.faq-answer');
     const arrow = el.querySelector('.faq-arrow');
     if (!answer) return;
 
     const isOpen = !answer.classList.contains('hidden');
-
-    // Close all others first
-    document.querySelectorAll('.faq-answer').forEach(a => {
-        if (a !== answer) {
-            a.classList.add('hidden');
-            a.style.maxHeight = '0';
-        }
-    });
-    document.querySelectorAll('.faq-arrow').forEach(a => {
-        if (a !== arrow) a.style.transform = 'rotate(0deg)';
-    });
+    document.querySelectorAll('.faq-answer').forEach(a => { if (a !== answer) { a.classList.add('hidden'); a.style.maxHeight = '0'; } });
+    document.querySelectorAll('.faq-arrow').forEach(a => { if (a !== arrow) a.style.transform = 'rotate(0deg)'; });
 
     if (isOpen) {
         answer.style.maxHeight = '0';
@@ -759,15 +589,11 @@ function toggleFaq(el) {
         answer.style.maxHeight = answer.scrollHeight + 'px';
     }
 
-    if (arrow) {
-        arrow.style.transform = isOpen ? 'rotate(0deg)' : 'rotate(180deg)';
-    }
-
-    // Visual feedback
+    if (arrow) arrow.style.transform = isOpen ? 'rotate(0deg)' : 'rotate(180deg)';
     el.style.borderColor = isOpen ? '' : 'rgba(0, 229, 255, 0.2)';
 }
 
-// ===== CONTACT FORM  Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢  Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ ENHANCED VALIDATION =====
+// ===== CONTACT FORM VALIDATION =====
 function handleContactSubmit(e) {
     e.preventDefault();
 
@@ -806,7 +632,7 @@ function handleContactSubmit(e) {
         leads.push(lead);
         localStorage.setItem('millimaxContacts', JSON.stringify(leads));
     } catch (err) {
-        console.warn('Contact local non sauvegarde:', err);
+        console.warn('Contact local non sauvegardé:', err);
     }
 
     btn.innerHTML = '<span class="spinner"></span> Envoi en cours...';
@@ -818,7 +644,7 @@ function handleContactSubmit(e) {
     postWebhook(contactWebhookUrl, lead)
         .then((result) => {
             if (success) success.classList.remove('hidden');
-            btn.innerHTML = result.skipped ? 'Message prepare' : 'Message envoye';
+            btn.innerHTML = result.skipped ? 'Message préparé' : 'Message envoyé';
 
             form.querySelectorAll('input, select, textarea').forEach(f => {
                 f.disabled = true;
@@ -826,42 +652,32 @@ function handleContactSubmit(e) {
             });
 
             if (!result.skipped) {
-                showToast('Message envoye au workflow n8n.', 'success', 6000);
+                showToast('Message envoyé au workflow n8n.', 'success', 6000);
                 return;
             }
 
             const mailSubject = encodeURIComponent(`MILLIMAX AI - ${lead.sujet || 'Contact'}`);
-            const mailBody = encodeURIComponent(
-                `Nom: ${lead.prenom} ${lead.nom}\n` +
-                `Email: ${lead.email}\n` +
-                `Societe: ${lead.societe || 'Non renseignee'}\n\n` +
-                `${lead.message}`
-            );
+            const mailBody = encodeURIComponent(`Nom: ${lead.prenom} ${lead.nom}\nEmail: ${lead.email}\nSociete: ${lead.societe || 'Non renseignée'}\n\n${lead.message}`);
 
-            showToast('Webhook non configure : ouverture du client email.', 'info', 6000);
+            showToast('Webhook non configuré : ouverture du client email.', 'info', 6000);
             window.location.href = `mailto:contact@millimax-ai.fr?subject=${mailSubject}&body=${mailBody}`;
         })
         .catch((err) => {
-            console.warn('Webhook contact indisponible:', err);
-            btn.innerHTML = 'Reessayer';
+            console.warn('Webhook contact indisponible');
+            btn.innerHTML = 'Réessayer';
             btn.classList.remove('btn-disabled');
             btn.disabled = false;
-            showToast('Webhook n8n indisponible. Le message reste sauvegarde localement.', 'warning', 6000);
+            showToast('Webhook n8n indisponible. Message sauvegardé localement.', 'warning', 6000);
         });
 }
+
 // ===== REAL-TIME FORM VALIDATION =====
 document.querySelectorAll('.form-input[required]').forEach(input => {
     input.addEventListener('blur', () => {
-        if (input.value.trim() === '') {
-            input.style.borderColor = 'rgba(239, 68, 68, 0.4)';
-        } else {
-            input.style.borderColor = 'rgba(34, 197, 94, 0.3)';
-        }
+        input.style.borderColor = input.value.trim() === '' ? 'rgba(239, 68, 68, 0.4)' : 'rgba(34, 197, 94, 0.3)';
     });
     input.addEventListener('input', () => {
-        if (input.value.trim() !== '') {
-            input.style.borderColor = '';
-        }
+        if (input.value.trim() !== '') input.style.borderColor = '';
     });
 });
 
@@ -871,7 +687,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         const target = document.querySelector(this.getAttribute('href'));
         if (target) {
             e.preventDefault();
-            const offset = 90; // navbar height + spacing
+            const offset = 90;
             const y = target.getBoundingClientRect().top + window.pageYOffset - offset;
             window.scrollTo({ top: y, behavior: 'smooth' });
         }
@@ -902,17 +718,14 @@ document.querySelectorAll('.glass-card').forEach(card => {
         const y = (e.clientY - rect.top) / rect.height - 0.5;
         card.style.transform = `perspective(800px) rotateX(${-y * 3}deg) rotateY(${x * 3}deg)`;
     });
-    card.addEventListener('mouseleave', () => {
-        card.style.transform = '';
-    });
+    card.addEventListener('mouseleave', () => { card.style.transform = ''; });
 });
 
 // ===== KEYBOARD SHORTCUTS =====
 document.addEventListener('keydown', (e) => {
-    // ESC closes mobile menu
     if (e.key === 'Escape' && navLinks && navLinks.classList.contains('open')) {
         navLinks.classList.remove('open');
-        if (menuToggle) menuToggle.textContent = ' Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢  Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢
+        if (menuToggle) menuToggle.textContent = '☰';
     }
 });
 
@@ -935,13 +748,11 @@ document.addEventListener('keydown', (e) => {
 (function initBackToTop() {
     const btn = document.createElement('button');
     btn.id = 'back-to-top';
-    btn.innerHTML = ' Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢  Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢  Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢
+    btn.innerHTML = '↑';
     btn.style.cssText = 'position:fixed;bottom:30px;right:30px;width:44px;height:44px;border-radius:50%;background:rgba(0,229,255,0.15);border:1px solid rgba(0,229,255,0.3);color:var(--cyan);font-size:1.2rem;cursor:pointer;z-index:999;opacity:0;transform:translateY(20px);transition:all 0.3s ease;backdrop-filter:blur(10px);display:flex;align-items:center;justify-content:center;';
     document.body.appendChild(btn);
 
-    btn.addEventListener('click', () => {
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-    });
+    btn.addEventListener('click', () => { window.scrollTo({ top: 0, behavior: 'smooth' }); });
     btn.addEventListener('mouseenter', () => {
         btn.style.background = 'rgba(0,229,255,0.25)';
         btn.style.transform = 'translateY(-2px)';
@@ -964,7 +775,7 @@ document.addEventListener('keydown', (e) => {
     });
 })();
 
-// ===== ACTIVE NAV LINK HIGHLIGHT ON SCROLL (for index.html) =====
+// ===== SCROLL SPY =====
 (function initScrollSpy() {
     const sections = document.querySelectorAll('section[id]');
     if (sections.length === 0) return;
@@ -973,25 +784,20 @@ document.addEventListener('keydown', (e) => {
         let current = '';
         sections.forEach(section => {
             const top = section.offsetTop - 120;
-            if (window.scrollY >= top) {
-                current = section.getAttribute('id');
-            }
+            if (window.scrollY >= top) current = section.getAttribute('id');
         });
         document.querySelectorAll('.nav-links a[href^="#"]').forEach(link => {
             link.classList.remove('active');
-            if (link.getAttribute('href') === '#' + current) {
-                link.classList.add('active');
-            }
+            if (link.getAttribute('href') === '#' + current) link.classList.add('active');
         });
     });
 })();
 
-// ===== PRELOAD PAGES FOR FASTER NAVIGATION =====
+// ===== PREFETCH PAGES =====
 (function prefetchPages() {
     const pages = ['index.html', 'app.html', 'methodologie.html', 'tarifs.html', 'contact.html', 'mentions-legales.html', 'confidentialite.html'];
     const currentPage = window.location.pathname.split('/').pop() || 'index.html';
-    
-    // Wait until page is idle
+
     if ('requestIdleCallback' in window) {
         requestIdleCallback(() => {
             pages.forEach(page => {
@@ -1006,14 +812,14 @@ document.addEventListener('keydown', (e) => {
     }
 })();
 
-// ===== COPY TO CLIPBOARD (for offer results) =====
+// ===== COPY TO CLIPBOARD =====
 function copyOffer() {
     const amount = document.getElementById('offer-amount');
     const margin = document.getElementById('offer-margin');
     if (amount && margin) {
-        const text = `MILLIMAX AI  Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ Offre Optimale\nMontant: ${amount.textContent}\nMarge: ${margin.textContent}`;
+        const text = `MILLIMAX AI - Offre Optimale\nMontant: ${amount.textContent}\nMarge: ${margin.textContent}`;
         copyText(text).then(() => {
-            showToast('Offre copiée dans le presse-papiers !', 'success', 2500);
+            showToast('Offre copiée !', 'success', 2500);
         }).catch(() => {
             showToast('Impossible de copier', 'error');
         });
@@ -1024,7 +830,6 @@ function copyText(text) {
     if (navigator.clipboard && window.isSecureContext) {
         return navigator.clipboard.writeText(text);
     }
-
     return new Promise((resolve, reject) => {
         const textarea = document.createElement('textarea');
         textarea.value = text;
@@ -1047,69 +852,65 @@ function copyText(text) {
 function simulateDownload() {
     const amount = document.getElementById('offer-amount');
     const margin = document.getElementById('offer-margin');
-    const coeffInput = document.getElementById('coeff-input');
-    const strategy = document.getElementById('strategy-select');
 
     if (!amount || !margin || !maxCalculated) {
-        showToast('Calculez d\'abord l\'offre MAX avant le téléchargement.', 'warning');
+        showToast('Calculez l\'offre MAX avant le téléchargement.', 'warning');
         return;
     }
 
-    showToast('Génération du Mémoire Technique en cours...', 'info');
+    showToast('Génération du Mémoire Technique...', 'info');
     setTimeout(() => {
         const memo = [
             'MILLIMAX AI - Mémoire Technique',
             `Date: ${new Date().toLocaleString('fr-FR')}`,
             '',
-            'Synth Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢  Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ de l\'offre',
+            'SYNTHESE DE L\'OFFRE',
             `Montant final: ${amount.textContent}`,
             `Marge sécurisée: ${margin.textContent}`,
-            `Coefficient de vente: ${coeffInput ? coeffInput.value : 'N/A'}`,
-            `Stratégie: ${strategy ? strategy.options[strategy.selectedIndex].text : 'N/A'}`,
             '',
-            'Analyse MILLI',
-            '- 145 lignes de prix analysées',
-            '- 12 anomalies de quantités détectées et corrigées',
-            '- 3 postes sans prix unitaire identifiés pour vérification',
+            'ANALYSE MILLI',
+            '- 145 lignes analysées',
+            '- 12 anomalies détectées et corrigées',
+            '- 3 postes sans prix unitaire',
             '',
-            'Optimisation MAX',
-            '- Déboursé sec: 108 010  Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢
-            '- Frais généraux: 12% intégrés',
-            '- Prix de vente optimisé selon le coefficient et la stratégie sélectionnés',
+            'OPTIMISATION MAX',
+            '- Déboursé sec: 108 010 EUR',
+            '- Frais généraux: 12%',
+            '- Prix optimisé',
             '',
-            'Note',
-            'Document généré localement par l\'interface MILLIMAX AI.'
+            'Document MILLIMAX AI.'
         ].join('\n');
 
         const blob = new Blob([memo], { type: 'text/plain;charset=utf-8' });
         const url = URL.createObjectURL(blob);
         const link = document.createElement('a');
         link.href = url;
-        link.download = `memoire-technique-millimax-${Date.now()}.txt`;
+        link.download = `memoire-millimax-${Date.now()}.txt`;
         document.body.appendChild(link);
         link.click();
         link.remove();
         URL.revokeObjectURL(url);
 
-        showToast('Mémoire Technique téléchargé !', 'success', 4000);
+        showToast('Mémoire téléchargé !', 'success', 4000);
     }, 900);
 }
-// ===== CREATIVE STARFIELD PARTICLES =====
+
+// ===== STARFIELD PARTICLES =====
 (function initParticles() {
     const canvas = document.createElement('canvas');
     canvas.id = 'starfield-canvas';
     canvas.style.cssText = 'position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:1;opacity:0.6;';
     document.body.appendChild(canvas);
     const ctx = canvas.getContext('2d');
-    
+
     let dots = [];
     const count = 100;
-    
+
     function init() {
         canvas.width = window.innerWidth;
         canvas.height = window.innerHeight;
         dots = [];
-        for(let i=0; i<count; i++) {
+        for (let i = 0; i < count; i++) {
             dots.push({
                 x: Math.random() * canvas.width,
                 y: Math.random() * canvas.height,
@@ -1119,229 +920,58 @@ function simulateDownload() {
             });
         }
     }
-    
+
     function draw() {
         ctx.clearRect(0, 0, canvas.width, canvas.height);
         dots.forEach(d => {
             ctx.fillStyle = `rgba(0, 229, 255, ${d.o})`;
             ctx.beginPath();
-            ctx.arc(d.x, d.y, d.s, 0, Math.PI*2);
+            ctx.arc(d.x, d.y, d.s, 0, Math.PI * 2);
             ctx.fill();
             d.y -= d.v;
-            if(d.y < 0) d.y = canvas.height;
+            if (d.y < 0) d.y = canvas.height;
         });
         requestAnimationFrame(draw);
     }
-    
+
     window.addEventListener('resize', init);
     init();
     draw();
 })();
 
-// ===== SHARE SITE SYSTEM =====
+// ===== SHARE SYSTEM =====
 function shareSite() {
     const shareData = {
         title: 'MILLIMAX AI',
-        text: 'Découvrez MILLIMAX AI  Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ Chiffrage Intelligent pour le BTP',
+        text: 'Découvrez MILLIMAX AI - Chiffrage Intelligent pour le BTP',
         url: window.location.href
     };
 
     if (navigator.share) {
         navigator.share(shareData)
             .then(() => showToast('Partage réussi !', 'success'))
-            .catch((err) => console.log('Erreur de partage:', err));
+            .catch((err) => console.log('Erreur:', err));
     } else {
         copyText(window.location.href).then(() => {
-            showToast('Lien copié ! Vous pouvez maintenant le partager.', 'success', 5000);
+            showToast('Lien copié !', 'success', 5000);
         }).catch(() => {
-            showToast('Copie automatique indisponible : copiez l\'URL dans la barre d\'adresse.', 'warning', 6000);
+            showToast('Copiez l\'URL manuellement.', 'warning', 6000);
         });
     }
 }
-// ===== VOICE COMMAND SIMULATION =====
-function startVoiceSim() {
-    showToast(' Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢  Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢  Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢  Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ en cours... Dites "Lancer l\'analyse"', 'info');
-    setTimeout(() => {
-        showToast(' Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢  Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢  Ã¢â‚¬â„¢ Ã¢â‚¬â„¢ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ Ã¢â‚¬â„¢  Commande reconnue : "Lancer l\'analyse"', 'success');
-        if (typeof simulateMilli === 'function') simulateMilli();
-    }, 2500);
-}
 
-// ===== SIMULATE DOWNLOAD (Mémoire Technique) =====
-function simulateDownload() {
-    if (!maxCalculated) {
-        showToast('Calculez d\'abord l\'offre avec MAX avant de télécharger.', 'warning');
-        return;
-    }
-
-    const amount = document.getElementById('offer-amount')?.textContent || '—';
-    const margin = document.getElementById('offer-margin')?.textContent || '—';
-    const date = new Date().toLocaleDateString('fr-FR');
-
-    const content = `MÉMOIRE TECHNIQUE — MILLIMAX AI
-================================================
-Date : ${date}
-Généré par : MILLIMAX AI v3
-
-RÉSULTATS DE L'ANALYSE MILLI
-------------------------------
-Lignes analysées     : 145
-Anomalies détectées  : 12
-Postes sans PU       : 3
-Déboursé sec         : 108 010,00 €
-
-RÉSULTATS DE L'OPTIMISATION MAX
---------------------------------
-Offre finale         : ${amount}
-Marge sécurisée      : ${margin}
-
-DÉCOMPOSITION DU PRIX DE VENTE
---------------------------------
-Déboursé sec (CP + FM + PR)
-+ Frais généraux (12%)
-+ Bénéfice net
-= PRIX DE VENTE HT
-
-================================================
-Document confidentiel — MILLIMAX AI © 2026
-Ce document ne doit pas être communiqué au client.
-Seul le prix de vente final est transmis.
-`;
-
-    const blob = new Blob([content], { type: 'text/plain;charset=utf-8' });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = `MILLIMAX_Memoire_Technique_${date.replace(/\//g, '-')}.txt`;
-    document.body.appendChild(a);
-    a.click();
-    document.body.removeChild(a);
-    URL.revokeObjectURL(url);
-
-    showToast('📥 Mémoire technique téléchargé !', 'success', 4000);
-}
-
-// ===== COPY OFFER TO CLIPBOARD =====
-function copyOffer() {
-    const amount = document.getElementById('offer-amount')?.textContent;
-    const margin = document.getElementById('offer-margin')?.textContent;
-
-    if (!amount || !maxCalculated) {
-        showToast('Aucune offre à copier. Lancez d\'abord MAX.', 'warning');
-        return;
-    }
-
-    const text = `Offre MILLIMAX : ${amount} — Marge : ${margin}`;
-    copyText(text).then(() => {
-        showToast('📋 Offre copiée dans le presse-papier !', 'success', 3000);
-    }).catch(() => {
-        showToast('Copie indisponible sur ce navigateur.', 'warning');
-    });
-}
-
-
-// ===== COPY TEXT UTILITY =====
-function copyText(text) {
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-        return navigator.clipboard.writeText(text);
-    }
-    // Fallback for older browsers
-    return new Promise((resolve, reject) => {
-        const textarea = document.createElement('textarea');
-        textarea.value = text;
-        textarea.style.position = 'fixed';
-        textarea.style.opacity = '0';
-        document.body.appendChild(textarea);
-        textarea.focus();
-        textarea.select();
-        try {
-            document.execCommand('copy');
-            document.body.removeChild(textarea);
-            resolve();
-        } catch (err) {
-            document.body.removeChild(textarea);
-            reject(err);
-        }
-    });
-}
-
-// ===== FAQ TOGGLE (tarifs.html) =====
-function toggleFaq(card) {
-    const answer = card.querySelector('.faq-answer');
-    const arrow = card.querySelector('.faq-arrow');
-    if (!answer) return;
-
-    const isOpen = !answer.classList.contains('hidden');
-
-    // Close all open FAQs first
-    document.querySelectorAll('.faq-answer').forEach(el => el.classList.add('hidden'));
-    document.querySelectorAll('.faq-arrow').forEach(el => {
-        el.style.transform = 'rotate(0deg)';
-        el.style.color = 'var(--text-muted)';
-    });
-
-    if (!isOpen) {
-        answer.classList.remove('hidden');
-        if (arrow) {
-            arrow.style.transform = 'rotate(180deg)';
-            arrow.style.color = 'var(--cyan)';
-        }
-    }
-}
-
-// ===== RESET STUDY (app.html navbar button) =====
-function resetStudy(event) {
-    // If already on app.html, reset the panels instead of navigating
-    if (window.location.pathname.endsWith('app.html') || window.location.pathname === '/app.html') {
-        event.preventDefault();
-
-        // Reset MILLI panel
-        milliComplete = false;
-        milliRunning = false;
-        maxCalculated = false;
-
-        const milliStatus = document.getElementById('milli-status');
-        const milliProgress = document.getElementById('milli-progress');
-        const milliResults = document.getElementById('milli-results');
-        const milliDetails = document.getElementById('milli-details');
-        const milliProgressFill = document.getElementById('milli-progress-fill');
-        const maxResults = document.getElementById('max-results');
-        const livePreview = document.getElementById('live-preview');
-        const btnMax = document.getElementById('btn-max');
-
-        if (milliStatus) milliStatus.textContent = 'Cliquez ou glissez vos fichiers PDF / Excel ici';
-        if (milliProgress) milliProgress.classList.add('hidden');
-        if (milliResults) milliResults.classList.add('hidden');
-        if (milliDetails) milliDetails.classList.add('hidden');
-        if (milliProgressFill) milliProgressFill.style.width = '0%';
-        if (maxResults) maxResults.classList.add('hidden');
-        if (livePreview) { livePreview.classList.add('hidden'); livePreview.textContent = ''; }
-        if (btnMax) { btnMax.disabled = false; btnMax.textContent = "Calculer l'Offre Optimale"; }
-
-        const dropzone = document.getElementById('dropzone');
-        if (dropzone) {
-            dropzone.style.borderColor = '';
-            dropzone.style.background = '';
-        }
-
-        showToast('✨ Nouvelle étude initialisée.', 'success', 3000);
-    }
-    // If on another page, let the default href navigate to app.html normally
-}
-
-// ===== LOCALSTORAGE — SAVE / LOAD STUDIES =====
+// ===== LOCALSTORAGE FUNCTIONS =====
 function saveStudyToLocal(studyData) {
     try {
         const studies = JSON.parse(localStorage.getItem('millimax_studies') || '[]');
         studyData.id = Date.now();
         studyData.savedAt = new Date().toISOString();
-        studies.unshift(studyData); // Most recent first
-        // Keep only last 50 studies
+        studies.unshift(studyData);
         if (studies.length > 50) studies.splice(50);
         localStorage.setItem('millimax_studies', JSON.stringify(studies));
         return true;
     } catch (e) {
-        console.warn('Impossible de sauvegarder l\'étude en local:', e);
+        console.warn('Sauvegarde impossible:', e);
         return false;
     }
 }

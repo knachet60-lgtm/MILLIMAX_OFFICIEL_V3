@@ -1,0 +1,4 @@
+Progress update:
+- Server validated: /api/health returns 200.
+- Detected corruption: index.html and start of styles.css contain HTML/CSS fragments mixed together.
+- Next planned edits: replace index.html with clean HTML; clean styles.css; then deduplicate/optimize script.js

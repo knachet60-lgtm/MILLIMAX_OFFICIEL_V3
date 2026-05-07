@@ -15,5 +15,19 @@
     "Codegeex.RepoIndex": true,
     "files.watcherExclude": {
         "**/target": true
+    },
+    "search.exclude": {
+        "": true
+    },
+    "search.useGlobalIgnoreFiles": true,
+    "workbench.editor.alwaysShowEditorActions": true,
+    "workbench.editor.autoLockGroups": {
+        "workbench.editor.chatDebug": true,
+        "workbench.editorinputs.searchEditorInput": true,
+        "agentSessionsWelcomePage": true,
+        "workbench.editor.browser": true,
+        "sas-notebook": true,
+        "jsProfileVisualizer.cpuprofile.table": true,
+        "workbench.input.interactive": true
     }
 }
