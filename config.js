@@ -3,5 +3,6 @@
 window.MILLIMAX_CONFIG = {
     contactWebhookUrl: '/api/contact',
     analysisWebhookUrl: '/api/analysis',
-    maxApiUrl: '/api/max'
+    maxApiUrl: '/api/max',
+    servicesDataUrl: '/data/services-maroc.json'
 };
