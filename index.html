@@ -1,88 +1,18 @@
-<<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="fr">
-
 <head>
-  <meta charset="UTF-8">
-  <title>MILLIMAX INDUSTRIAL</title>
-
-  <link rel="stylesheet" href="styles.css">
-</head>
-
-<body>
-
-  <!-- INTRO SCREEN -->
-  <div id="intro-screen" class="intro-screen"
-       onclick="this.classList.add('fade-out')">
-
-    <div class="intro-content">
-      <img src="start-icon.png" class="intro-btn">
-      <div class="intro-text">Tap anywhere to enter</div>
-    </div>
-
-  </div>
-
-  <!-- SITE CONTENT -->
-  <header class="hero">
-
-    <h1>MILLIMAX INDUSTRIAL SOLUTIONS</h1>
-
-    <p>
-      Maintenance industrielle • Soudage • Tuyauterie • Construction métallique
-    </p>
-
-    <button onclick="contact()">
-      Contactez-nous
-    </button>
-
-  </header>
-
-  <script src="script.js"></script>
-
-</body>
-</html>!DOCTYPE html>
-<html lang="fr">
-<head><head><header class="hero">
-  <h1>MILLIMAX INDUSTRIAL SOLUTIONS</h1>
-</header>
-  <meta charset="UTF-8">
-  <title>MILLIMAX INDUSTRIAL</title>
-
-  <link rel="stylesheet" href="styles.css">.intro-screen {
-  position: fixed;
-  width: 100%;
-  height: 100%;
-  background: #020617;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  curs
-}
-
-.intro-screen.fade-out {
-  display: none;
-}
-
-.intro-text {
-  color: white;
-  margin-top: 10px;
-  text-align: center;
-}
-</head><head>
-  <meta charset="UTF-8">
-  <title>MILLIMAX INDUSTRIAL</title>
-
-  <link rel="stylesheet" href="styles.css">
-</head>
-
-ame="twitter:image" content="https://millimax-ai.fr/logo.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MILLIMAX AI — L'intelligence du chiffrage BTP</title>
+    <meta name="description" content="MILLIMAX AI analyse vos dossiers de consultation (DCE/BPU/CCTP), détecte les anomalies de quantités et calcule l'offre optimale pour maximiser vos marges.">
+    <meta property="og:title" content="MILLIMAX AI — Chiffrez plus vite, gagnez plus souvent">
+    <meta property="og:description" content="L'intelligence artificielle au service du chiffrage de projet BTP.">
+    <meta property="og:image" content="logo.png">
     <link rel="stylesheet" href="styles.css">
     <link rel="manifest" href="manifest.json">
-    <link rel="sitemap" type="application/xml" href="/sitemap.xml">
     <meta name="theme-color" content="#050509">
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <script>
-        // SÃƒÂ©curitÃƒÂ© Mobile : Suppression automatique de l'intro aprÃƒÂ¨s 4 secondes
+        // Sécurité Mobile : Suppression automatique de l'intro après 4 secondes
         window.addEventListener('DOMContentLoaded', () => {
             setTimeout(() => {
                 const intro = document.getElementById('intro-screen');
@@ -90,197 +20,27 @@ ame="twitter:image" content="https://millimax-ai.fr/logo.png">
                     intro.classList.add('fade-out');
                 }
             }, 4000); 
+
+            // Sur PC, on force l'ouverture après 2 secondes pour ne pas attendre
+            if (!('ontouchstart' in window)) {
+                setTimeout(() => {
+                    const intro = document.getElementById('intro-screen');
+                    if (intro && !intro.classList.contains('fade-out')) {
+                        intro.classList.add('fade-out');
+                    }
+                }, 2000);
+            }
         });
     </script>
-</head><section class="project-form">
-
-  <h2>Fiche Projet</h2>
-
-  <div class="form-grid">
-
-    <input type="text" placeholder="🔢 Numéro">
-
-    <input type="text" placeholder="🏗️ Type">
-
-    <input type="text" placeholder="📊 Statut">
-
-    <input type="text" placeholder="👤 Responsable">
-
-    <textarea placeholder="📝 Description"></textarea>
-
-    <input type="text" placeholder="⭐ Complexité">
-
-    <input type="number" placeholder="💰 Budget (€)">
-
-    <input type="file">
-
-  </div>
-
-  <button onclick="saveProject()">Enregistrer</button>
-
-</section><script src="script.js"></script>
-<head>
-  <title>MILLIMAX</title>
-
-  <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
-
-  <!-- content ديالك هنا -->
-
-  <script src="script.js"></script>
-</body>
-<body><body><body>
-
-  <!-- INTRO SCREEN -->
-  <div id="intro-screen" class="intro-screen"
-       onclick="this.classList.add('fade-out')">
-
-    <div class="intro-content">
-      <img src="start-icon.png" class="intro-btn">
-      <div class="intro-text">Tap anywhere to enter</div>
-    </div>
-
-  </div>
-
-  <!-- SITE CONTENT -->
-  <header class="hero">
-    <h1>MILLIMAX INDUSTRIAL SOLUTIONS</h1>
-
-    <p>
-      Maintenance industrielle • Soudage • Tuyauterie • Construction métallique
-    </p>
-
-    <button onclick="contact()">
-      Contactez-nous
-    </button>
-  </header>
-
-</body><body>
-
-  <!-- INTRO SCREEN -->
-  <div id="intro-screen" class="intro-screen"
-       onclick="this.classList.add('fade-out')">
-
-    <div class="intro-content">
-      <img src="start-icon.png" class="intro-btn">
-      <div class="intro-text">Tap anywhere to enter</div>
-    </div>
-
-  </div>
-
-  <!-- SITE CONTENT -->
-  <header class="hero">
-    <h1>MILLIMAX INDUSTRIAL SOLUTIONS</h1>
-
-    <p>
-      Maintenance industrielle • Soudage • Tuyauterie • Construction métallique
-    </p>
-
-    <button onclick="contact()">
-      Contactez-nous
-    </button>
-  </header>
-
-</body><body>
-
-  <!-- INTRO SCREEN -->
-  <div id="intro-screen" class="intro-screen"
-       onclick="this.classList.add('fade-out')">
-
-    <div class="intro-content">
-      <img src="start-icon.png" class="intro-btn">
-      <div class="intro-text">Tap anywhere to enter</div>
-    </div>
-
-  </div>
-
-  <!-- SITE CONTENT -->
-  <header class="hero">
-    <h1>MILLIMAX INDUSTRIAL SOLUTIONS</h1>
-
-    <p>
-      Maintenance industrielle • Soudage • Tuyauterie • Construction métallique
-    </p>
-
-    <button onclick="contact()">
-      Contactez-nous
-    </button>
-  </header>
-
-</body><body>
-
-  <!-- INTRO SCREEN -->
-  <div id="intro-screen" class="intro-screen"
-       onclick="this.classList.add('fade-out')">
-
-    <div class="intro-content">
-      <img src="start-icon.png" class="intro-btn">
-      <div class="intro-text">Tap anywhere to enter</div>
-    </div>
-
-  </div>
-
-  <!-- SITE CONTENT -->
-  <header class="hero">
-    <h1>MILLIMAX INDUSTRIAL SOLUTIONS</h1>
-
-    <p>
-      Maintenance industrielle • Soudage • Tuyauterie • Construction métallique
-    </p>
-
-    <button onclick="contact()">
-      Contactez-nous
-    </button>
-  </header>
-
-</body>
-
-  <!-- INTRO SCREEN -->.intro-screen {
-  position: fixed;
-  width: 100%;
-  height: 100vh;
-  background: #020617;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-direction: column;
-  cursor: pointer;
-  z-index: 9999;
-}
-
-.intro-screen.fade-out {
-  display: none;
-}
-
-.intro-text {
-  color: white;
-  margin-top: 15px;
-  font-size: 16px;
-}
-  <div id="intro-screen" class="intro-screen" onclick="this.classList.add('fade-out')">
-    <div class="intro-content">
-      <img src="start-icon.png" class="intro-btn">
-      <div class="intro-text">Tap anywhere to enter</div>
-    </div>
-  </div>
-
     <!-- ===== INTRO SCREEN (SPLASH) ===== -->
     <div id="intro-screen" class="intro-screen" onclick="this.classList.add('fade-out')">
         <div class="intro-content">
-            <img src="start-icon.png" alt="DÃƒÂ©marrer MILLIMAX" class="intro-btn">
+            <img src="start-icon.png" alt="Démarrer MILLIMAX" class="intro-btn">
             <div class="intro-text">Tap anywhere to enter</div>
         </div>
     </div>
-    <script>
-        // Sur PC, on force l'ouverture aprÃƒÂ¨s 2 secondes pour ne pas attendre
-        if (!('ontouchstart' in window)) {
-            setTimeout(() => {
-                document.getElementById('intro-screen').classList.add('fade-out');
-            }, 2000);
-        }
-    </script>
 
     <!-- Ambient Effects -->
     <div class="grid-bg"></div>
@@ -301,14 +61,14 @@ ame="twitter:image" content="https://millimax-ai.fr/logo.png">
         <ul class="nav-links" id="nav-links">
             <li><a href="index.html" class="active">Accueil</a></li>
             <li><a href="app.html">Application</a></li>
-            <li><a href="methodologie.html">MÃƒÂ©thodologie</a></li>
+            <li><a href="methodologie.html">Méthodologie</a></li>
             <li><a href="tarifs.html">Tarifs</a></li>
             <li><a href="contact.html">Contact</a></li>
         </ul>
 
         <div style="display:flex;align-items:center;gap:12px;">
-            <a href="app.html" class="btn-primary">Nouvelle Ãƒâ€°tude +</a>
-            <button class="menu-toggle" id="menu-toggle" aria-label="Menu">Ã¢ËœÂ°</button>
+            <a href="app.html" class="btn-primary">Nouvelle Étude +</a>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Menu">☰</button>
         </div>
     </nav>
 
@@ -319,7 +79,7 @@ ame="twitter:image" content="https://millimax-ai.fr/logo.png">
         <section class="hero">
             <div class="hero-badge">
                 <span class="dot"></span>
-                PropulsÃƒÂ© par l'IA Ã¢â‚¬â€ Version 2.0
+                Propulsé par l'IA — Version 2.0
             </div>
             <h1>
                 Chiffrez <span class="gradient-text">plus vite</span>,<br>
@@ -327,25 +87,25 @@ ame="twitter:image" content="https://millimax-ai.fr/logo.png">
             </h1>
             <p class="hero-subtitle">
                 MILLIMAX AI analyse vos dossiers de consultation (DCE/BPU/CCTP), 
-                dÃƒÂ©tecte les anomalies de quantitÃƒÂ©s et calcule l'offre optimale 
-                pour maximiser vos marges tout en restant compÃƒÂ©titif.
+                détecte les anomalies de quantités et calcule l'offre optimale
+                pour maximiser vos marges tout en restant compétitif.
             </p>
             <div class="hero-actions">
                 <a href="app.html" class="btn-primary" style="padding:14px 32px;font-size:0.95rem;">
-                    Ã¢Å¡Â¡ Lancer une Ãƒâ€°tude
+                    ⚡ Lancer une Étude
                 </a>
                 <a href="methodologie.html" class="btn-secondary" style="padding:14px 32px;font-size:0.95rem;">
-                    MÃƒÂ©thode Ã¢â€ â€™
+                    Méthode →
                 </a>
                 <button onclick="shareSite()" class="btn-secondary" style="padding:14px 20px; font-size:0.9rem; background: rgba(34, 197, 94, 0.1); border-color: rgba(34, 197, 94, 0.3); color: #4ade80; cursor: pointer; border-radius: 12px; font-family: inherit; font-weight: 600;">
-                    Ã°Å¸â€â€” Partager
+                    🔗 Partager
                 </button>
             </div>
 
             <div class="hero-stats">
                 <div class="hero-stat anim-fade-up">
                     <div class="number"><span class="accent-cyan">98</span>%</div>
-                    <div class="label">PrÃƒÂ©cision IA</div>
+                    <div class="label">Précision IA</div>
                 </div>
                 <div class="hero-stat anim-fade-up">
                     <div class="number"><span class="accent-red">3x</span></div>
@@ -357,66 +117,66 @@ ame="twitter:image" content="https://millimax-ai.fr/logo.png">
                 </div>
                 <div class="hero-stat anim-fade-up">
                     <div class="number"><span class="accent-red">500</span>+</div>
-                    <div class="label">Ãƒâ€°tudes RÃƒÂ©alisÃƒÂ©es</div>
+                    <div class="label">Études Réalisées</div>
                 </div>
             </div>
         </section>
 
-        <!-- LE PROBLÃƒË†ME / LA SOLUTION -->
+        <!-- LE PROBLÈME / LA SOLUTION -->
         <section class="section" id="probleme">
             <div class="section-header anim-fade-up">
-                <div class="section-label">Le dÃƒÂ©fi</div>
-                <h2 class="section-title">L'ÃƒÂ©quilibre impossible du chiffrage</h2>
+                <div class="section-label">Le défi</div>
+                <h2 class="section-title">L'équilibre impossible du chiffrage</h2>
                 <p class="section-desc">
-                    Le chiffrage de projet est le premier dÃƒÂ©fi du chef de projet : 
-                    trouver l'ÃƒÂ©quilibre entre compÃƒÂ©titivitÃƒÂ© et rentabilitÃƒÂ©.
+                    Le chiffrage de projet est le premier défi du chef de projet :
+                    trouver l'équilibre entre compétitivité et rentabilité.
                 </p>
             </div>
 
             <div class="app-grid" style="gap:24px;">
                 <div class="glass-card anim-fade-up" style="padding:36px;border-left:3px solid var(--red);">
-                    <span style="font-size:2rem;display:block;margin-bottom:14px;">Ã¢Å¡Â Ã¯Â¸Â</span>
+                    <span style="font-size:2rem;display:block;margin-bottom:14px;">⚠️</span>
                     <h3 style="font-size:1.1rem;font-weight:700;margin-bottom:10px;color:var(--red);">
-                        Sous-chiffrage = Pertes financiÃƒÂ¨res
+                        Sous-chiffrage = Pertes financières
                     </h3>
                     <p style="color:var(--text-secondary);font-size:0.9rem;line-height:1.7;">
-                        En sous-estimant les coÃƒÂ»ts, vous risquez de manquer de ressources financiÃƒÂ¨res 
-                        pour mener le projet ÃƒÂ  terme. Les pÃƒÂ©nalitÃƒÂ©s de retard (Ã¢â€°Ë†3% du budget), 
-                        les dÃƒÂ©missions et formations imprÃƒÂ©vues aggravent la situation.
+                        En sous-estimant les coûts, vous risquez de manquer de ressources financières
+                        pour mener le projet à terme. Les pénalités de retard (≈3% du budget),
+                        les démissions et formations imprévues aggravent la situation.
                     </p>
                 </div>
                 <div class="glass-card anim-fade-up" style="padding:36px;border-left:3px solid var(--cyan);">
-                    <span style="font-size:2rem;display:block;margin-bottom:14px;">Ã°Å¸â€œË†</span>
+                    <span style="font-size:2rem;display:block;margin-bottom:14px;">📈</span>
                     <h3 style="font-size:1.1rem;font-weight:700;margin-bottom:10px;color:var(--cyan);">
-                        Sur-chiffrage = Perte du marchÃƒÂ©
+                        Sur-chiffrage = Perte du marché
                     </h3>
                     <p style="color:var(--text-secondary);font-size:0.9rem;line-height:1.7;">
-                        Un devis trop ÃƒÂ©levÃƒÂ© dÃƒÂ©courage les commanditaires et les pousse 
-                        vers des concurrents plus compÃƒÂ©titifs. Vous perdez l'opportunitÃƒÂ© 
-                        et le chiffre d'affaires associÃƒÂ©.
+                        Un devis trop élevé décourage les commanditaires et les pousse
+                        vers des concurrents plus compétitifs. Vous perdez l'opportunité
+                        et le chiffre d'affaires associé.
                     </p>
                 </div>
             </div>
 
             <div class="glass-card cyan-accent anim-fade-up" style="padding:36px;margin-top:24px;text-align:center;">
-                <span style="font-size:2.5rem;display:block;margin-bottom:14px;">Ã°Å¸Å½Â¯</span>
+                <span style="font-size:2.5rem;display:block;margin-bottom:14px;">🎯</span>
                 <h3 style="font-size:1.2rem;font-weight:700;margin-bottom:10px;">
-                    MILLIMAX trouve l'ÃƒÂ©quilibre optimal
+                    MILLIMAX trouve l'équilibre optimal
                 </h3>
                 <p style="color:var(--text-secondary);font-size:0.9rem;line-height:1.7;max-width:600px;margin:0 auto;">
-                    Notre IA calcule le <strong style="color:var(--text-primary);">prix de vente idÃƒÂ©al</strong> 
-                    en intÃƒÂ©grant vos coÃƒÂ»ts de production, les frais de dÃƒÂ©placement et matÃƒÂ©riel, 
-                    les provisions de risques (pÃƒÂ©nalitÃƒÂ©s, dÃƒÂ©missions, formations) 
-                    et la marge bÃƒÂ©nÃƒÂ©ficiaire cible de votre entreprise.
+                    Notre IA calcule le <strong style="color:var(--text-primary);">prix de vente idéal</strong>
+                    en intégrant vos coûts de production, les frais de déplacement et matériel,
+                    les provisions de risques (pénalités, démissions, formations)
+                    et la marge bénéficiaire cible de votre entreprise.
                 </p>
             </div>
         </section>
 
-        <!-- COMMENT Ãƒâ€¡A MARCHE -->
+        <!-- COMMENT ÇA MARCHE -->
         <section class="section" id="fonctionnalites">
             <div class="section-header anim-fade-up">
-                <div class="section-label">Comment ÃƒÂ§a marche</div>
-                <h2 class="section-title">Deux moteurs, une solution complÃƒÂ¨te</h2>
+                <div class="section-label">Comment ça marche</div>
+                <h2 class="section-title">Deux moteurs, une solution complète</h2>
                 <p class="section-desc">
                     MILLIMAX combine l'analyse documentaire IA <strong>(MILLI)</strong> et 
                     l'optimisation tarifaire <strong>(MAX)</strong> pour transformer votre processus de chiffrage.
@@ -432,256 +192,17 @@ ame="twitter:image" content="https://millimax-ai.fr/logo.png">
                 <div class="glass-card process-step anim-fade-up">
                     <div class="step-number">02</div>
                     <div class="step-title">Analyse IA intelligente</div>
-                    <div class="step-desc">L'IA identifie les lignes de prix, dÃƒÂ©tecte les anomalies de quantitÃƒÂ©s, les doublons, et structure le devis complet.</div>
+                    <div class="step-desc">L'IA identifie les lignes de prix, détecte les anomalies de quantités, les doublons, et structure le devis complet.</div>
                 </div>
                 <div class="glass-card process-step anim-fade-up">
                     <div class="step-number">03</div>
                     <div class="step-title">Optimisation MAX</div>
-                    <div class="step-desc">IntÃƒÂ©gration des coÃƒÂ»ts directs/indirects, provisions de risques et calcul du coefficient de vente optimal pour votre marge cible.</div>
+                    <div class="step-desc">Intégration des coûts directs/indirects, provisions de risques et calcul du coefficient de vente optimal pour votre marge cible.</div>
                 </div>
                 <div class="glass-card process-step anim-fade-up">
                     <div class="step-number">04</div>
                     <div class="step-title">Export & soumission</div>
-                    <div class="step-desc">TÃƒÂ©lÃƒÂ©chargez votre mÃƒÂ©moire technique complet et votre offre financiÃƒÂ¨re prÃƒÂªte ÃƒÂ  soumettre au client.</div>
-                </div>
-            </div>
-        </section>
-
-        <!-- STRUCTURE DU DEVIS -->
-        <section class="section">
-            <div class="section-header anim-fade-up">
-                <div class="section-label">Structure du chiffrage</div>
-                <h2 class="section-title">Tous les coÃƒÂ»ts, rien que les coÃƒÂ»ts</h2>
-                <p class="section-desc">
-                    MILLIMAX intÃƒÂ¨gre automatiquement les trois piliers du chiffrage professionnel.
-                </p>
-            </div>
-
-            <div class="features-grid">
-                <div class="glass-card feature-card cyan-accent anim-fade-up">
-                    <span class="feature-icon">Ã°Å¸â€˜Â·</span>
-                    <div class="feature-title">CoÃƒÂ»ts de production</div>
-                    <div class="feature-desc">
-                        Salaires des ÃƒÂ©quipes majorÃƒÂ©s du coefficient sociÃƒÂ©tÃƒÂ© (loyer, support, machines), 
-                        coÃƒÂ»ts des sous-traitants et ÃƒÂ©quipes externes contribuant au projet.
-                    </div>
-                </div>
-                <div class="glass-card feature-card anim-fade-up">
-                    <span class="feature-icon">Ã°Å¸Å¡â€”</span>
-                    <div class="feature-title">Frais & MatÃƒÂ©riel</div>
-                    <div class="feature-desc">
-                        DÃƒÂ©placements chez le client (frÃƒÂ©quences, durÃƒÂ©es estimÃƒÂ©es), 
-                        licences logicielles, matÃƒÂ©riel spÃƒÂ©cifique prÃƒÂ©vu par le cahier des charges.
-                    </div>
-                </div>
-                <div class="glass-card feature-card red-accent anim-fade-up">
-                    <span class="feature-icon">Ã°Å¸â€ºÂ¡Ã¯Â¸Â</span>
-                    <div class="feature-title">Provisions de risques</div>
-                    <div class="feature-desc">
-                        PÃƒÂ©nalitÃƒÂ©s de retard (~3% du budget), risques de dÃƒÂ©part des personnes clÃƒÂ©s, 
-                        coÃƒÂ»ts de formation des nouvelles recrues et imprÃƒÂ©vus projet.
-                    </div>
-                </div>
-            </div>
-
-            <!-- SchÃƒÂ©ma visuel du calcul -->
-            <div class="glass-card anim-fade-up" style="padding:40px;margin-top:30px;">
-                <h3 style="text-align:center;font-size:1rem;font-weight:700;margin-bottom:24px;color:var(--text-muted);text-transform:uppercase;letter-spacing:2px;">
-                    Formule du chiffrage MILLIMAX
-                </h3>
-                <div style="display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;">
-                    <div style="background:rgba(0,229,255,0.08);border:1px solid rgba(0,229,255,0.2);padding:16px 24px;border-radius:12px;text-align:center;">
-                        <div style="font-size:0.7rem;color:var(--cyan);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px;">CoÃƒÂ»ts production</div>
-                        <div style="font-family:'JetBrains Mono',monospace;font-weight:700;font-size:1.1rem;">CP</div>
-                    </div>
-                    <span style="font-size:1.5rem;color:var(--text-muted);">+</span>
-                    <div style="background:rgba(255,255,255,0.03);border:1px solid var(--border-subtle);padding:16px 24px;border-radius:12px;text-align:center;">
-                        <div style="font-size:0.7rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px;">Frais & MatÃƒÂ©riel</div>
-                        <div style="font-family:'JetBrains Mono',monospace;font-weight:700;font-size:1.1rem;">FM</div>
-                    </div>
-                    <span style="font-size:1.5rem;color:var(--text-muted);">+</span>
-                    <div style="background:rgba(255,0,51,0.06);border:1px solid rgba(255,0,51,0.2);padding:16px 24px;border-radius:12px;text-align:center;">
-                        <div style="font-size:0.7rem;color:var(--red);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px;">Provisions risques</div>
-                        <div style="font-family:'JetBrains Mono',monospace;font-weight:700;font-size:1.1rem;">PR</div>
-                    </div>
-                    <span style="font-size:1.5rem;color:var(--text-muted);">+</span>
-                    <div style="background:rgba(34,197,94,0.06);border:1px solid rgba(34,197,94,0.2);padding:16px 24px;border-radius:12px;text-align:center;">
-                        <div style="font-size:0.7rem;color:#4ade80;text-transform:uppercase;letter-spacing:1px;margin-bottom:4px;">Marge projet</div>
-                        <div style="font-family:'JetBrains Mono',monospace;font-weight:700;font-size:1.1rem;">MP</div>
-                    </div>
-                    <span style="font-size:1.5rem;color:var(--text-muted);">=</span>
-                    <div style="background:linear-gradient(135deg,rgba(0,229,255,0.1),rgba(255,0,51,0.1));border:2px solid rgba(255,255,255,0.15);padding:16px 28px;border-radius:12px;text-align:center;box-shadow:var(--glow-cyan);">
-                        <div style="font-size:0.7rem;color:var(--text-primary);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px;font-weight:700;">Devis Client</div>
-                        <div style="font-family:'JetBrains Mono',monospace;font-weight:900;font-size:1.2rem;color:var(--cyan);">PV</div>
-                    </div>
-                </div>
-                <p style="text-align:center;margin-top:20px;font-size:0.82rem;color:var(--text-muted);">
-                    Les coÃƒÂ»ts ne sont jamais communiquÃƒÂ©s au client Ã¢â‚¬â€ seul le <strong style="color:var(--text-primary);">prix de vente final (PV)</strong> est partagÃƒÂ©.
-                </p>
-            </div>
-        </section>
-
-        <!-- TARIFS PAR PROFIL -->
-        <section class="section">
-            <div class="section-header anim-fade-up">
-                <div class="section-label">Grille tarifaire intÃƒÂ©grÃƒÂ©e</div>
-                <h2 class="section-title">CoÃƒÂ»ts et prix de vente par profil</h2>
-                <p class="section-desc">
-                    MILLIMAX intÃƒÂ¨gre les grilles tarifaires du marchÃƒÂ© pour des projets en rÃƒÂ©gie comme au forfait.
-                </p>
-            </div>
-
-            <div class="glass-card anim-fade-up" style="padding:0;overflow:hidden;">
-                <table style="width:100%;border-collapse:collapse;font-size:0.88rem;">
-                    <thead>
-                        <tr style="background:rgba(0,229,255,0.06);">
-                            <th style="text-align:left;padding:16px 20px;color:var(--cyan);font-weight:700;font-size:0.75rem;text-transform:uppercase;letter-spacing:1.5px;">Profil</th>
-                            <th style="text-align:center;padding:16px 20px;color:var(--text-muted);font-weight:700;font-size:0.75rem;text-transform:uppercase;letter-spacing:1.5px;">CoÃƒÂ»t moyen / jour</th>
-                            <th style="text-align:center;padding:16px 20px;color:var(--text-muted);font-weight:700;font-size:0.75rem;text-transform:uppercase;letter-spacing:1.5px;">Prix de vente / jour</th>
-                            <th style="text-align:center;padding:16px 20px;color:#4ade80;font-weight:700;font-size:0.75rem;text-transform:uppercase;letter-spacing:1.5px;">Marge</th>
-                        </tr>
-                    </thead>
-                    <tbody style="color:var(--text-secondary);">
-                        <tr style="border-top:1px solid var(--border-dim);">
-                            <td style="padding:14px 20px;font-weight:600;color:var(--text-primary);">
-                                Ã°Å¸Ââ€  Expert
-                            </td>
-                            <td style="text-align:center;padding:14px 20px;font-family:'JetBrains Mono',monospace;">550 Ã¢â€šÂ¬</td>
-                            <td style="text-align:center;padding:14px 20px;font-family:'JetBrains Mono',monospace;color:var(--text-primary);font-weight:600;">650 Ã¢â€šÂ¬</td>
-                            <td style="text-align:center;padding:14px 20px;font-family:'JetBrains Mono',monospace;color:#4ade80;font-weight:700;">15.4%</td>
-                        </tr>
-                        <tr style="border-top:1px solid var(--border-dim);">
-                            <td style="padding:14px 20px;font-weight:600;color:var(--text-primary);">
-                                Ã¢Â­Â Senior
-                            </td>
-                            <td style="text-align:center;padding:14px 20px;font-family:'JetBrains Mono',monospace;">450 Ã¢â€šÂ¬</td>
-                            <td style="text-align:center;padding:14px 20px;font-family:'JetBrains Mono',monospace;color:var(--text-primary);font-weight:600;">500 Ã¢â€šÂ¬</td>
-                            <td style="text-align:center;padding:14px 20px;font-family:'JetBrains Mono',monospace;color:#4ade80;font-weight:700;">10.0%</td>
-                        </tr>
-                        <tr style="border-top:1px solid var(--border-dim);">
-                            <td style="padding:14px 20px;font-weight:600;color:var(--text-primary);">
-                                Ã¢Å“â€¦ ConfirmÃƒÂ©
-                            </td>
-                            <td style="text-align:center;padding:14px 20px;font-family:'JetBrains Mono',monospace;">300 Ã¢â€šÂ¬</td>
-                            <td style="text-align:center;padding:14px 20px;font-family:'JetBrains Mono',monospace;color:var(--text-primary);font-weight:600;">400 Ã¢â€šÂ¬</td>
-                            <td style="text-align:center;padding:14px 20px;font-family:'JetBrains Mono',monospace;color:#4ade80;font-weight:700;">25.0%</td>
-                        </tr>
-                        <tr style="border-top:1px solid var(--border-dim);">
-                            <td style="padding:14px 20px;font-weight:600;color:var(--text-primary);">
-                                Ã°Å¸Å¸Â¢ Junior
-                            </td>
-                            <td style="text-align:center;padding:14px 20px;font-family:'JetBrains Mono',monospace;">200 Ã¢â€šÂ¬</td>
-                            <td style="text-align:center;padding:14px 20px;font-family:'JetBrains Mono',monospace;color:var(--text-primary);font-weight:600;">300 Ã¢â€šÂ¬</td>
-                            <td style="text-align:center;padding:14px 20px;font-family:'JetBrains Mono',monospace;color:#4ade80;font-weight:700;">33.3%</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-            <p class="anim-fade-up" style="text-align:center;margin-top:16px;font-size:0.82rem;color:var(--text-muted);">
-                MILLIMAX prend en compte l'inflation salariale sur les contrats multi-annuels (2-3 ans) et ajuste automatiquement le mix d'ÃƒÂ©quipe.
-            </p>
-        </section>
-
-        <!-- FORFAIT vs RÃƒâ€°GIE -->
-        <section class="section">
-            <div class="section-header anim-fade-up">
-                <div class="section-label">Modes de facturation</div>
-                <h2 class="section-title">Forfait ou RÃƒÂ©gie : MILLIMAX s'adapte</h2>
-            </div>
-
-            <div class="app-grid" style="gap:24px;">
-                <div class="glass-card cyan-accent anim-fade-up" style="padding:36px;">
-                    <h3 style="font-family:'JetBrains Mono',monospace;font-size:1.1rem;font-weight:700;color:var(--cyan);margin-bottom:14px;">PROJET AU FORFAIT</h3>
-                    <p style="color:var(--text-secondary);font-size:0.88rem;line-height:1.7;margin-bottom:20px;">
-                        Budget fixe, payable en tranches prÃƒÂ©dÃƒÂ©finies. MILLIMAX optimise le plan de charge 
-                        en tenant compte des profils et des phases projet.
-                    </p>
-                    <div style="display:flex;flex-direction:column;gap:8px;">
-                        <div style="display:flex;justify-content:space-between;padding:10px 14px;background:rgba(0,229,255,0.04);border-radius:8px;font-size:0.82rem;">
-                            <span style="color:var(--text-secondary);">Lancement</span>
-                            <span style="font-family:'JetBrains Mono',monospace;font-weight:600;color:var(--cyan);">20%</span>
-                        </div>
-                        <div style="display:flex;justify-content:space-between;padding:10px 14px;background:rgba(0,229,255,0.04);border-radius:8px;font-size:0.82rem;">
-                            <span style="color:var(--text-secondary);">Validation conception</span>
-                            <span style="font-family:'JetBrains Mono',monospace;font-weight:600;color:var(--cyan);">40%</span>
-                        </div>
-                        <div style="display:flex;justify-content:space-between;padding:10px 14px;background:rgba(0,229,255,0.04);border-radius:8px;font-size:0.82rem;">
-                            <span style="color:var(--text-secondary);">Validation recette</span>
-                            <span style="font-family:'JetBrains Mono',monospace;font-weight:600;color:var(--cyan);">30%</span>
-                        </div>
-                        <div style="display:flex;justify-content:space-between;padding:10px 14px;background:rgba(0,229,255,0.04);border-radius:8px;font-size:0.82rem;">
-                            <span style="color:var(--text-secondary);">Fin de garantie</span>
-                            <span style="font-family:'JetBrains Mono',monospace;font-weight:600;color:var(--cyan);">10%</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="glass-card red-accent anim-fade-up" style="padding:36px;">
-                    <h3 style="font-family:'JetBrains Mono',monospace;font-size:1.1rem;font-weight:700;color:var(--red);margin-bottom:14px;">PROJET EN RÃƒâ€°GIE</h3>
-                    <p style="color:var(--text-secondary);font-size:0.88rem;line-height:1.7;margin-bottom:20px;">
-                        Mise ÃƒÂ  disposition d'ETP avec un prix de vente quotidien par niveau de sÃƒÂ©nioritÃƒÂ©. 
-                        MILLIMAX anticipe l'inflation et l'ÃƒÂ©volution des coÃƒÂ»ts sur la durÃƒÂ©e du contrat.
-                    </p>
-                    <div style="display:flex;flex-direction:column;gap:8px;">
-                        <div style="display:flex;align-items:center;gap:10px;padding:10px 14px;background:rgba(255,0,51,0.04);border-radius:8px;font-size:0.82rem;">
-                            <span style="color:var(--red);">Ã¢Å“â€œ</span>
-                            <span style="color:var(--text-secondary);">Facturation au temps passÃƒÂ©</span>
-                        </div>
-                        <div style="display:flex;align-items:center;gap:10px;padding:10px 14px;background:rgba(255,0,51,0.04);border-radius:8px;font-size:0.82rem;">
-                            <span style="color:var(--red);">Ã¢Å“â€œ</span>
-                            <span style="color:var(--text-secondary);">Suivi de l'inflation salariale</span>
-                        </div>
-                        <div style="display:flex;align-items:center;gap:10px;padding:10px 14px;background:rgba(255,0,51,0.04);border-radius:8px;font-size:0.82rem;">
-                            <span style="color:var(--red);">Ã¢Å“â€œ</span>
-                            <span style="color:var(--text-secondary);">Optimisation du mix junior/senior</span>
-                        </div>
-                        <div style="display:flex;align-items:center;gap:10px;padding:10px 14px;background:rgba(255,0,51,0.04);border-radius:8px;font-size:0.82rem;">
-                            <span style="color:var(--red);">Ã¢Å“â€œ</span>
-                            <span style="color:var(--text-secondary);">Gestion des contrats multi-annuels</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- FEATURES -->
-        <section class="section">
-            <div class="section-header anim-fade-up">
-                <div class="section-label">FonctionnalitÃƒÂ©s</div>
-                <h2 class="section-title">Tout ce dont vous avez besoin</h2>
-                <p class="section-desc">Des outils pensÃƒÂ©s pour les professionnels qui veulent remporter plus de marchÃƒÂ©s.</p>
-            </div>
-
-            <div class="features-grid">
-                <div class="glass-card feature-card anim-fade-up">
-                    <span class="feature-icon">Ã°Å¸â€œâ€ž</span>
-                    <div class="feature-title">Scan PDF & Excel</div>
-                    <div class="feature-desc">Import automatique de vos DCE, BPU, CCTP et cahiers des charges en quelques secondes.</div>
-                </div>
-                <div class="glass-card feature-card anim-fade-up">
-                    <span class="feature-icon">Ã°Å¸â€Â</span>
-                    <div class="feature-title">DÃƒÂ©tection d'anomalies</div>
-                    <div class="feature-desc">L'IA identifie les erreurs de quantitÃƒÂ©s, les doublons, les postes sans prix unitaire et les incohÃƒÂ©rences.</div>
-                </div>
-                <div class="glass-card feature-card anim-fade-up">
-                    <span class="feature-icon">Ã°Å¸â€œÅ </span>
-                    <div class="feature-title">Analyse de marchÃƒÂ©</div>
-                    <div class="feature-desc">Comparaison avec les prix du marchÃƒÂ© et les grilles tarifaires par profil pour un positionnement compÃƒÂ©titif.</div>
-                </div>
-                <div class="glass-card feature-card anim-fade-up">
-                    <span class="feature-icon">Ã°Å¸Å½Â¯</span>
-                    <div class="feature-title">Optimisation des marges</div>
-                    <div class="feature-desc">Calcul du coefficient de vente optimal intÃƒÂ©grant coÃƒÂ»ts directs, indirects et provisions de risques.</div>
-                </div>
-                <div class="glass-card feature-card anim-fade-up">
-                    <span class="feature-icon">Ã°Å¸â€œâ€˜</span>
-                    <div class="feature-title">MÃƒÂ©moire technique</div>
-                    <div class="feature-desc">GÃƒÂ©nÃƒÂ©ration automatique de votre mÃƒÂ©moire technique et de l'offre financiÃƒÂ¨re prÃƒÂªts ÃƒÂ  soumettre.</div>
-                </div>
-                <div class="glass-card feature-card anim-fade-up">
-                    <span class="feature-icon">Ã°Å¸â€â€™</span>
-                    <div class="feature-title">DonnÃƒÂ©es sÃƒÂ©curisÃƒÂ©es</div>
-                    <div class="feature-desc">Chiffrement TLS 1.3 en transit, AES-256 au repos. Conforme RGPD. Rien n'est partagÃƒÂ©.</div>
+                    <div class="step-desc">Téléchargez votre mémoire technique complet et votre offre financière prête à soumettre au client.</div>
                 </div>
             </div>
         </section>
@@ -692,8 +213,8 @@ ame="twitter:image" content="https://millimax-ai.fr/logo.png">
                 <div class="section-label">Simulateur ROI</div>
                 <h2 class="section-title">Calculez votre gain potentiel</h2>
                 <p class="section-desc">
-                    Ajustez vos volumes mensuels pour obtenir une estimation prudente du temps libÃƒÂ©rÃƒÂ©,
-                    de la capacitÃƒÂ© supplÃƒÂ©mentaire et de la marge potentielle gÃƒÂ©nÃƒÂ©rÃƒÂ©e avec MILLIMAX.
+                    Ajustez vos volumes mensuels pour obtenir une estimation prudente du temps libéré,
+                    de la capacité supplémentaire et de la marge potentielle générée avec MILLIMAX.
                 </p>
             </div>
 
@@ -701,15 +222,15 @@ ame="twitter:image" content="https://millimax-ai.fr/logo.png">
                 <div class="roi-controls">
                     <div class="roi-slider">
                         <div class="roi-slider-header">
-                            <label for="roi-studies">Ãƒâ€°tudes par mois</label>
-                            <span><strong id="roi-studies-value">8</strong> ÃƒÂ©tudes</span>
+                            <label for="roi-studies">Études par mois</label>
+                            <span><strong id="roi-studies-value">8</strong> études</span>
                         </div>
                         <input type="range" id="roi-studies" min="1" max="40" value="8">
                     </div>
 
                     <div class="roi-slider">
                         <div class="roi-slider-header">
-                            <label for="roi-hours">Heures par ÃƒÂ©tude</label>
+                            <label for="roi-hours">Heures par étude</label>
                             <span><strong id="roi-hours-value">6</strong> h</span>
                         </div>
                         <input type="range" id="roi-hours" min="1" max="30" value="6">
@@ -717,39 +238,39 @@ ame="twitter:image" content="https://millimax-ai.fr/logo.png">
 
                     <div class="roi-slider">
                         <div class="roi-slider-header">
-                            <label for="roi-margin">Marge moyenne par ÃƒÂ©tude gagnÃƒÂ©e</label>
-                            <span><strong id="roi-margin-value">2 500 Ã¢â€šÂ¬</strong></span>
+                            <label for="roi-margin">Marge moyenne par étude gagnée</label>
+                            <span><strong id="roi-margin-value">2 500 €</strong></span>
                         </div>
                         <input type="range" id="roi-margin" min="500" max="20000" step="500" value="2500">
                     </div>
 
                     <p class="roi-note">
-                        HypothÃƒÂ¨se conservatrice : 45% du temps de chiffrage libÃƒÂ©rÃƒÂ© et 30% de conversion
-                        de cette capacitÃƒÂ© en marge additionnelle.
+                        Hypothèse conservatrice : 45% du temps de chiffrage libéré et 30% de conversion
+                        de cette capacité en marge additionnelle.
                     </p>
                 </div>
 
                 <div class="roi-results" aria-live="polite">
                     <div class="roi-result-card">
-                        <span class="roi-result-label">Heures libÃƒÂ©rÃƒÂ©es / mois</span>
+                        <span class="roi-result-label">Heures libérées / mois</span>
                         <strong id="roi-hours-saved">22 h</strong>
                     </div>
                     <div class="roi-result-card">
-                        <span class="roi-result-label">Ãƒâ€°tudes supplÃƒÂ©mentaires possibles</span>
+                        <span class="roi-result-label">Études supplémentaires possibles</span>
                         <strong id="roi-extra-studies">3,7</strong>
                     </div>
                     <div class="roi-result-card">
                         <span class="roi-result-label">Marge potentielle / mois</span>
-                        <strong id="roi-monthly-gain">2 750 Ã¢â€šÂ¬</strong>
+                        <strong id="roi-monthly-gain">2 750 €</strong>
                     </div>
                     <div class="roi-result-card">
                         <span class="roi-result-label">Projection annuelle</span>
-                        <strong id="roi-annual-gain">33 000 Ã¢â€šÂ¬</strong>
+                        <strong id="roi-annual-gain">33 000 €</strong>
                     </div>
                 </div>
 
-                <div class="roi-cta">
-                    <a href="app.html" class="btn-primary">Tester sur une ÃƒÂ©tude</a>
+                <div class="roi-target-cta" style="grid-column: 1 / -1; display: flex; justify-content: center; padding-top: 20px;">
+                    <a href="app.html" class="btn-primary">Tester sur une étude</a>
                 </div>
             </div>
         </section>
@@ -757,17 +278,17 @@ ame="twitter:image" content="https://millimax-ai.fr/logo.png">
         <!-- CTA -->
         <section class="section" style="text-align:center;">
             <div class="glass-card cyan-accent" style="padding:60px 40px;max-width:800px;margin:0 auto;">
-                <h2 class="section-title anim-fade-up" style="margin-bottom:16px;">PrÃƒÂªt ÃƒÂ  transformer votre chiffrage ?</h2>
+                <h2 class="section-title anim-fade-up" style="margin-bottom:16px;">Prêt à transformer votre chiffrage ?</h2>
                 <p class="section-desc anim-fade-up" style="margin-bottom:14px;">
-                    Comme le dit l'adage : <em>"La force d'un bon chef de projet est de rÃƒÂ©aliser ce qu'il promet : 
-                    la qualitÃƒÂ© et les dÃƒÂ©lais au client, et la marge ÃƒÂ  l'entreprise."</em>
+                    Comme le dit l'adage : <em>"La force d'un bon chef de projet est de réaliser ce qu'il promet :
+                    la qualité et les délais au client, et la marge à l'entreprise."</em>
                 </p>
                 <p class="section-desc anim-fade-up" style="margin-bottom:32px;">
-                    Commencez gratuitement avec 3 ÃƒÂ©tudes offertes. Aucune carte bancaire requise.
+                    Commencez gratuitement avec 3 études offertes. Aucune carte bancaire requise.
                 </p>
                 <div class="anim-fade-up">
                     <a href="app.html" class="btn-primary" style="padding:16px 40px;font-size:1rem;">
-                        Ã¢Å¡Â¡ DÃƒÂ©marrer maintenant
+                        ⚡ Démarrer maintenant
                     </a>
                 </div>
             </div>
@@ -783,22 +304,15 @@ ame="twitter:image" content="https://millimax-ai.fr/logo.png">
                 <span class="logo-max">MAX</span>
             </div>
         </div>
-        <p class="footer-text">Ã‚Â© 2026 MILLIMAX AI Ã¢â‚¬â€ L'intelligence du chiffrage. Tous droits rÃƒÂ©servÃƒÂ©s.</p>
+        <p class="footer-text">© 2026 MILLIMAX AI — L'intelligence du chiffrage. Tous droits réservés.</p>
         <div class="footer-links">
-            <a href="mentions-legales.html">Mentions LÃ©gales</a>
-            <a href="confidentialite.html">ConfidentialitÃ©</a>
+            <a href="mentions-legales.html">Mentions Légales</a>
+            <a href="confidentialite.html">Confidentialité</a>
             <a href="contact.html">Contact</a>
         </div>
     </footer>
 
     <script src="config.js"></script>
     <script src="script.js"></script>
-    <script>
-        // Force suppression de l'intro aprÃƒÂ¨s 5s quoi qu'il arrive
-        setTimeout(function() {
-            var intro = document.getElementById('intro-screen');
-            if(intro) intro.style.display = 'none';
-        }, 5000);
-    </script>
 </body>
 </html>
